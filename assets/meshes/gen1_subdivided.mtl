@@ -1,0 +1,19 @@
+# Procedural material library for gen1
+
+newmtl subdivided_crown
+Kd 0.4600 0.5600 0.4800
+Ks 0.1200 0.1400 0.1200
+Ke 0.0000 0.0000 0.0000
+Ns 20.00
+Pr 0.800
+Pm 0.040
+d 1.0000
+
+newmtl subdivided_stone
+Kd 0.5800 0.6100 0.6400
+Ks 0.1400 0.1400 0.1500
+Ke 0.0000 0.0000 0.0000
+Ns 24.00
+Pr 0.780
+Pm 0.050
+d 1.0000

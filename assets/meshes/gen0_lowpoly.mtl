@@ -1,0 +1,10 @@
+# Procedural material library for gen0
+
+newmtl raw_clay
+Kd 0.6400 0.6500 0.6800
+Ks 0.0500 0.0500 0.0500
+Ke 0.0000 0.0000 0.0000
+Ns 12.00
+Pr 0.920
+Pm 0.000
+d 1.0000

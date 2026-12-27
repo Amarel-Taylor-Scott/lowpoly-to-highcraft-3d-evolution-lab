@@ -1,0 +1,977 @@
+{
+  "assets_renders_disk_summary": {
+    "file_count": 21,
+    "files_bytes": {
+      "assets/meshes/gen0_lowpoly.mtl": 164,
+      "assets/meshes/gen0_lowpoly.obj": 3308,
+      "assets/meshes/gen1_subdivided.mtl": 305,
+      "assets/meshes/gen1_subdivided.obj": 13057,
+      "assets/meshes/gen2_sculpted.mtl": 751,
+      "assets/meshes/gen2_sculpted.obj": 31503,
+      "assets/meshes/gen3_architectural.mtl": 1366,
+      "assets/meshes/gen3_architectural.obj": 63976,
+      "assets/meshes/gen4_organic_props.mtl": 2200,
+      "assets/meshes/gen4_organic_props.obj": 97541,
+      "assets/meshes/gen5_highcraft.mtl": 2200,
+      "assets/meshes/gen5_highcraft.obj": 126412,
+      "assets/textures/moss_foliage_albedo.png": 52398,
+      "assets/textures/stone_albedo.png": 55854,
+      "assets/textures/stone_ao.png": 35233,
+      "assets/textures/stone_normal.png": 109689,
+      "assets/textures/stone_roughness.png": 29459,
+      "assets/textures/water_caustics_albedo.png": 98469,
+      "assets/textures/water_normal.png": 102386,
+      "renders/evolution_contact_sheet.png": 662389,
+      "renders/evolution_gen0_to_gen5.mp4": 2562515
+    },
+    "max_allowed_mib": 4.5,
+    "total_bytes": 4051175,
+    "total_mib": 3.864,
+    "within_budget": true
+  },
+  "contact_sheet": {
+    "bytes": 662389,
+    "height": 814,
+    "path": "renders/evolution_contact_sheet.png",
+    "width": 1564
+  },
+  "generations": [
+    {
+      "active_mechanics": [
+        "camera_orbit"
+      ],
+      "active_textures": [],
+      "axes_scores": {
+        "geometry_topology": {
+          "ci_95_high": 24.54,
+          "ci_95_low": 23.34,
+          "sample_count": 16,
+          "score_0_100": 24.0
+        },
+        "lighting_atmosphere": {
+          "ci_95_high": 22.25,
+          "ci_95_low": 21.15,
+          "sample_count": 16,
+          "score_0_100": 21.66
+        },
+        "mechanics_and_ideas": {
+          "ci_95_high": 15.04,
+          "ci_95_low": 13.45,
+          "sample_count": 16,
+          "score_0_100": 14.29
+        },
+        "performance_budget": {
+          "ci_95_high": 85.76,
+          "ci_95_low": 84.8,
+          "sample_count": 16,
+          "score_0_100": 85.32
+        },
+        "procedural_textures": {
+          "ci_95_high": 0.0,
+          "ci_95_low": 0.0,
+          "sample_count": 16,
+          "score_0_100": 0.0
+        },
+        "surface_materials": {
+          "ci_95_high": 13.02,
+          "ci_95_low": 10.92,
+          "sample_count": 16,
+          "score_0_100": 12.0
+        }
+      },
+      "composite_score": {
+        "ci_95_high": 22.17,
+        "ci_95_low": 21.52,
+        "sample_count": 16,
+        "score_0_100": 21.85
+      },
+      "frame_visual_metrics": {
+        "cpu_render_ms": 269.11,
+        "global_chroma_mean_u8": 29.47,
+        "global_dynamic_range_u8": 97.63,
+        "global_edge_energy": 0.64
+      },
+      "generation_id": "gen0",
+      "generation_index": 0,
+      "summary": "48 flat triangles, un-beveled prism/pyramid silhouette, flat clay shading",
+      "title": "Gen 0: Raw Low-Poly Blockout",
+      "topology": {
+        "bbox_extent": [
+          4.9,
+          2.86,
+          4.2435
+        ],
+        "boundary_edges": 0,
+        "clean_manifold": true,
+        "component_count": 3,
+        "degenerate_triangles": 0,
+        "edge_count": 72,
+        "generation_id": "gen0",
+        "generation_index": 0,
+        "has_smooth_normals": false,
+        "has_uvs": false,
+        "material_group_count": 1,
+        "materials_used": [
+          "raw_clay"
+        ],
+        "min_triangle_area": 0.415865,
+        "mtl_bytes": 164,
+        "mtl_path": "assets/meshes/gen0_lowpoly.mtl",
+        "nan_or_inf_values": 0,
+        "non_manifold_edges": 0,
+        "obj_bytes": 3308,
+        "obj_path": "assets/meshes/gen0_lowpoly.obj",
+        "orientation_mismatches": 0,
+        "signed_volume": 12.7796,
+        "total_surface_area": 52.105,
+        "triangle_count": 48,
+        "vertex_count": 30
+      }
+    },
+    {
+      "active_mechanics": [
+        "camera_orbit",
+        "keyboard_movement"
+      ],
+      "active_textures": [],
+      "axes_scores": {
+        "geometry_topology": {
+          "ci_95_high": 36.96,
+          "ci_95_low": 35.26,
+          "sample_count": 16,
+          "score_0_100": 36.06
+        },
+        "lighting_atmosphere": {
+          "ci_95_high": 40.81,
+          "ci_95_low": 40.19,
+          "sample_count": 16,
+          "score_0_100": 40.51
+        },
+        "mechanics_and_ideas": {
+          "ci_95_high": 29.06,
+          "ci_95_low": 27.97,
+          "sample_count": 16,
+          "score_0_100": 28.57
+        },
+        "performance_budget": {
+          "ci_95_high": 86.34,
+          "ci_95_low": 85.09,
+          "sample_count": 16,
+          "score_0_100": 85.71
+        },
+        "procedural_textures": {
+          "ci_95_high": 9.07,
+          "ci_95_low": 6.98,
+          "sample_count": 16,
+          "score_0_100": 8.0
+        },
+        "surface_materials": {
+          "ci_95_high": 12.98,
+          "ci_95_low": 11.05,
+          "sample_count": 16,
+          "score_0_100": 12.0
+        }
+      },
+      "composite_score": {
+        "ci_95_high": 32.02,
+        "ci_95_low": 31.3,
+        "sample_count": 16,
+        "score_0_100": 31.65
+      },
+      "frame_visual_metrics": {
+        "cpu_render_ms": 581.98,
+        "global_chroma_mean_u8": 45.7,
+        "global_dynamic_range_u8": 62.29,
+        "global_edge_energy": 0.4
+      },
+      "generation_id": "gen1",
+      "generation_index": 1,
+      "summary": "192 triangles via 1x midpoint subdivision plus edge-bevel relaxation",
+      "title": "Gen 1: Midpoint Subdivided & Beveled",
+      "topology": {
+        "bbox_extent": [
+          4.7565,
+          2.8053,
+          4.197
+        ],
+        "boundary_edges": 0,
+        "clean_manifold": true,
+        "component_count": 3,
+        "degenerate_triangles": 0,
+        "edge_count": 288,
+        "generation_id": "gen1",
+        "generation_index": 1,
+        "has_smooth_normals": false,
+        "has_uvs": false,
+        "material_group_count": 2,
+        "materials_used": [
+          "subdivided_crown",
+          "subdivided_stone"
+        ],
+        "min_triangle_area": 0.091732,
+        "mtl_bytes": 305,
+        "mtl_path": "assets/meshes/gen1_subdivided.mtl",
+        "nan_or_inf_values": 0,
+        "non_manifold_edges": 0,
+        "obj_bytes": 13057,
+        "obj_path": "assets/meshes/gen1_subdivided.obj",
+        "orientation_mismatches": 0,
+        "signed_volume": 12.8379,
+        "total_surface_area": 50.143,
+        "triangle_count": 192,
+        "vertex_count": 102
+      }
+    },
+    {
+      "active_mechanics": [
+        "camera_orbit",
+        "keyboard_movement",
+        "autopilot_tour"
+      ],
+      "active_textures": [
+        "stone_albedo.png",
+        "stone_normal.png",
+        "stone_roughness.png",
+        "stone_ao.png",
+        "moss_foliage_albedo.png"
+      ],
+      "axes_scores": {
+        "geometry_topology": {
+          "ci_95_high": 72.36,
+          "ci_95_low": 69.84,
+          "sample_count": 16,
+          "score_0_100": 70.99
+        },
+        "lighting_atmosphere": {
+          "ci_95_high": 48.59,
+          "ci_95_low": 47.27,
+          "sample_count": 16,
+          "score_0_100": 47.89
+        },
+        "mechanics_and_ideas": {
+          "ci_95_high": 43.69,
+          "ci_95_low": 42.07,
+          "sample_count": 16,
+          "score_0_100": 42.86
+        },
+        "performance_budget": {
+          "ci_95_high": 87.06,
+          "ci_95_low": 86.16,
+          "sample_count": 16,
+          "score_0_100": 86.65
+        },
+        "procedural_textures": {
+          "ci_95_high": 85.14,
+          "ci_95_low": 83.91,
+          "sample_count": 16,
+          "score_0_100": 84.53
+        },
+        "surface_materials": {
+          "ci_95_high": 47.8,
+          "ci_95_low": 46.36,
+          "sample_count": 16,
+          "score_0_100": 47.09
+        }
+      },
+      "composite_score": {
+        "ci_95_high": 62.43,
+        "ci_95_low": 61.66,
+        "sample_count": 16,
+        "score_0_100": 62.09
+      },
+      "frame_visual_metrics": {
+        "cpu_render_ms": 823.01,
+        "global_chroma_mean_u8": 55.43,
+        "global_dynamic_range_u8": 71.25,
+        "global_edge_energy": 2.08
+      },
+      "generation_id": "gen2",
+      "generation_index": 2,
+      "summary": "384 triangles, strata cliffs, smooth vn, UVs, procedural PBR stone & moss",
+      "title": "Gen 2: Sculpted Strata & PBR Stone/Moss",
+      "topology": {
+        "bbox_extent": [
+          4.7969,
+          2.893,
+          4.2618
+        ],
+        "boundary_edges": 0,
+        "clean_manifold": true,
+        "component_count": 9,
+        "degenerate_triangles": 0,
+        "edge_count": 576,
+        "generation_id": "gen2",
+        "generation_index": 2,
+        "has_smooth_normals": true,
+        "has_uvs": true,
+        "material_group_count": 3,
+        "materials_used": [
+          "carved_roof",
+          "moss_pbr",
+          "stone_pbr"
+        ],
+        "min_triangle_area": 0.028689,
+        "mtl_bytes": 751,
+        "mtl_path": "assets/meshes/gen2_sculpted.mtl",
+        "nan_or_inf_values": 0,
+        "non_manifold_edges": 0,
+        "obj_bytes": 31503,
+        "obj_path": "assets/meshes/gen2_sculpted.obj",
+        "orientation_mismatches": 0,
+        "signed_volume": 14.1058,
+        "total_surface_area": 60.7494,
+        "triangle_count": 384,
+        "vertex_count": 210
+      }
+    },
+    {
+      "active_mechanics": [
+        "camera_orbit",
+        "keyboard_movement",
+        "autopilot_tour",
+        "collectible_beacons"
+      ],
+      "active_textures": [
+        "stone_albedo.png",
+        "stone_normal.png",
+        "stone_roughness.png",
+        "stone_ao.png",
+        "moss_foliage_albedo.png",
+        "water_caustics_albedo.png",
+        "water_normal.png"
+      ],
+      "axes_scores": {
+        "geometry_topology": {
+          "ci_95_high": 89.93,
+          "ci_95_low": 88.18,
+          "sample_count": 16,
+          "score_0_100": 89.07
+        },
+        "lighting_atmosphere": {
+          "ci_95_high": 70.57,
+          "ci_95_low": 69.42,
+          "sample_count": 16,
+          "score_0_100": 70.0
+        },
+        "mechanics_and_ideas": {
+          "ci_95_high": 57.99,
+          "ci_95_low": 56.29,
+          "sample_count": 16,
+          "score_0_100": 57.14
+        },
+        "performance_budget": {
+          "ci_95_high": 88.34,
+          "ci_95_low": 87.46,
+          "sample_count": 16,
+          "score_0_100": 87.92
+        },
+        "procedural_textures": {
+          "ci_95_high": 97.38,
+          "ci_95_low": 95.31,
+          "sample_count": 16,
+          "score_0_100": 96.33
+        },
+        "surface_materials": {
+          "ci_95_high": 79.34,
+          "ci_95_low": 77.11,
+          "sample_count": 16,
+          "score_0_100": 78.18
+        }
+      },
+      "composite_score": {
+        "ci_95_high": 80.14,
+        "ci_95_low": 79.47,
+        "sample_count": 16,
+        "score_0_100": 79.81
+      },
+      "frame_visual_metrics": {
+        "cpu_render_ms": 1021.23,
+        "global_chroma_mean_u8": 66.28,
+        "global_dynamic_range_u8": 103.24,
+        "global_edge_energy": 3.28
+      },
+      "generation_id": "gen3",
+      "generation_index": 3,
+      "summary": "768 triangles, carved stone arch, beacon, water basin, steps, golden rim & fog",
+      "title": "Gen 3: Architecture, Basin & Golden Hour",
+      "topology": {
+        "bbox_extent": [
+          5.9,
+          3.3709,
+          5.9
+        ],
+        "boundary_edges": 0,
+        "clean_manifold": true,
+        "component_count": 32,
+        "degenerate_triangles": 0,
+        "edge_count": 1152,
+        "generation_id": "gen3",
+        "generation_index": 3,
+        "has_smooth_normals": true,
+        "has_uvs": true,
+        "material_group_count": 6,
+        "materials_used": [
+          "beacon_glow",
+          "carved_roof",
+          "carved_stone",
+          "moss_pbr",
+          "stone_pbr",
+          "water_basin"
+        ],
+        "min_triangle_area": 0.00433,
+        "mtl_bytes": 1366,
+        "mtl_path": "assets/meshes/gen3_architectural.mtl",
+        "nan_or_inf_values": 0,
+        "non_manifold_edges": 0,
+        "obj_bytes": 63976,
+        "obj_path": "assets/meshes/gen3_architectural.obj",
+        "orientation_mismatches": 0,
+        "signed_volume": 22.4226,
+        "total_surface_area": 137.521,
+        "triangle_count": 768,
+        "vertex_count": 448
+      }
+    },
+    {
+      "active_mechanics": [
+        "camera_orbit",
+        "keyboard_movement",
+        "autopilot_tour",
+        "collectible_beacons",
+        "dynamic_water_reflection",
+        "ambient_particles"
+      ],
+      "active_textures": [
+        "stone_albedo.png",
+        "stone_normal.png",
+        "stone_roughness.png",
+        "stone_ao.png",
+        "moss_foliage_albedo.png",
+        "water_caustics_albedo.png",
+        "water_normal.png"
+      ],
+      "axes_scores": {
+        "geometry_topology": {
+          "ci_95_high": 97.37,
+          "ci_95_low": 95.59,
+          "sample_count": 16,
+          "score_0_100": 96.49
+        },
+        "lighting_atmosphere": {
+          "ci_95_high": 85.08,
+          "ci_95_low": 82.79,
+          "sample_count": 16,
+          "score_0_100": 83.99
+        },
+        "mechanics_and_ideas": {
+          "ci_95_high": 86.77,
+          "ci_95_low": 84.71,
+          "sample_count": 16,
+          "score_0_100": 85.71
+        },
+        "performance_budget": {
+          "ci_95_high": 91.51,
+          "ci_95_low": 90.61,
+          "sample_count": 16,
+          "score_0_100": 91.06
+        },
+        "procedural_textures": {
+          "ci_95_high": 99.21,
+          "ci_95_low": 98.18,
+          "sample_count": 16,
+          "score_0_100": 98.67
+        },
+        "surface_materials": {
+          "ci_95_high": 99.75,
+          "ci_95_low": 98.98,
+          "sample_count": 16,
+          "score_0_100": 99.37
+        }
+      },
+      "composite_score": {
+        "ci_95_high": 93.05,
+        "ci_95_low": 92.34,
+        "sample_count": 16,
+        "score_0_100": 92.71
+      },
+      "frame_visual_metrics": {
+        "cpu_render_ms": 886.79,
+        "global_chroma_mean_u8": 55.95,
+        "global_dynamic_range_u8": 154.97,
+        "global_edge_energy": 5.0
+      },
+      "generation_id": "gen4",
+      "generation_index": 4,
+      "summary": "1,152 triangles, articulated companion, reeds, stepping stones, warm glow & fireflies",
+      "title": "Gen 4: Organic Props, Reflections & Glow",
+      "topology": {
+        "bbox_extent": [
+          5.9,
+          3.3709,
+          5.9
+        ],
+        "boundary_edges": 0,
+        "clean_manifold": true,
+        "component_count": 62,
+        "degenerate_triangles": 0,
+        "edge_count": 1728,
+        "generation_id": "gen4",
+        "generation_index": 4,
+        "has_smooth_normals": true,
+        "has_uvs": true,
+        "material_group_count": 11,
+        "materials_used": [
+          "actor_accent",
+          "actor_shell",
+          "ambient_orb",
+          "beacon_glow",
+          "carved_roof",
+          "carved_stone",
+          "moss_pbr",
+          "pathway_stone",
+          "reed_foliage",
+          "stone_pbr",
+          "water_basin"
+        ],
+        "min_triangle_area": 5e-05,
+        "mtl_bytes": 2200,
+        "mtl_path": "assets/meshes/gen4_organic_props.mtl",
+        "nan_or_inf_values": 0,
+        "non_manifold_edges": 0,
+        "obj_bytes": 97541,
+        "obj_path": "assets/meshes/gen4_organic_props.obj",
+        "orientation_mismatches": 0,
+        "signed_volume": 22.5563,
+        "total_surface_area": 141.9265,
+        "triangle_count": 1152,
+        "vertex_count": 700
+      }
+    },
+    {
+      "active_mechanics": [
+        "camera_orbit",
+        "keyboard_movement",
+        "autopilot_tour",
+        "collectible_beacons",
+        "dynamic_water_reflection",
+        "ambient_particles",
+        "evolving_web_audio"
+      ],
+      "active_textures": [
+        "stone_albedo.png",
+        "stone_normal.png",
+        "stone_roughness.png",
+        "stone_ao.png",
+        "moss_foliage_albedo.png",
+        "water_caustics_albedo.png",
+        "water_normal.png"
+      ],
+      "axes_scores": {
+        "geometry_topology": {
+          "ci_95_high": 99.81,
+          "ci_95_low": 98.45,
+          "sample_count": 16,
+          "score_0_100": 99.21
+        },
+        "lighting_atmosphere": {
+          "ci_95_high": 94.53,
+          "ci_95_low": 92.63,
+          "sample_count": 16,
+          "score_0_100": 93.63
+        },
+        "mechanics_and_ideas": {
+          "ci_95_high": 99.65,
+          "ci_95_low": 98.53,
+          "sample_count": 16,
+          "score_0_100": 99.15
+        },
+        "performance_budget": {
+          "ci_95_high": 92.53,
+          "ci_95_low": 91.56,
+          "sample_count": 16,
+          "score_0_100": 92.05
+        },
+        "procedural_textures": {
+          "ci_95_high": 99.75,
+          "ci_95_low": 98.65,
+          "sample_count": 16,
+          "score_0_100": 99.29
+        },
+        "surface_materials": {
+          "ci_95_high": 99.65,
+          "ci_95_low": 98.6,
+          "sample_count": 16,
+          "score_0_100": 99.15
+        }
+      },
+      "composite_score": {
+        "ci_95_high": 97.62,
+        "ci_95_low": 97.16,
+        "sample_count": 16,
+        "score_0_100": 97.37
+      },
+      "frame_visual_metrics": {
+        "cpu_render_ms": 1030.87,
+        "global_chroma_mean_u8": 65.16,
+        "global_dynamic_range_u8": 176.15,
+        "global_edge_energy": 6.08
+      },
+      "generation_id": "gen5",
+      "generation_index": 5,
+      "summary": "1,536 clean manifold tris, micro-beveled hero surfaces, PBR + bloom + particles",
+      "title": "Gen 5: High-Craft Twilight Showcase",
+      "topology": {
+        "bbox_extent": [
+          5.9,
+          3.3717,
+          5.9
+        ],
+        "boundary_edges": 0,
+        "clean_manifold": true,
+        "component_count": 62,
+        "degenerate_triangles": 0,
+        "edge_count": 2304,
+        "generation_id": "gen5",
+        "generation_index": 5,
+        "has_smooth_normals": true,
+        "has_uvs": true,
+        "material_group_count": 11,
+        "materials_used": [
+          "actor_accent",
+          "actor_shell",
+          "ambient_orb",
+          "beacon_glow",
+          "carved_roof",
+          "carved_stone",
+          "moss_pbr",
+          "pathway_stone",
+          "reed_foliage",
+          "stone_pbr",
+          "water_basin"
+        ],
+        "min_triangle_area": 5e-05,
+        "mtl_bytes": 2200,
+        "mtl_path": "assets/meshes/gen5_highcraft.mtl",
+        "nan_or_inf_values": 0,
+        "non_manifold_edges": 0,
+        "obj_bytes": 126412,
+        "obj_path": "assets/meshes/gen5_highcraft.obj",
+        "orientation_mismatches": 0,
+        "signed_volume": 22.5826,
+        "total_surface_area": 141.8307,
+        "triangle_count": 1536,
+        "vertex_count": 892
+      }
+    }
+  ],
+  "grid_cell": {
+    "axes": {
+      "audio_base_freq_hz": 220.0,
+      "audio_bitrate_kbps": 128,
+      "audio_channels": 2,
+      "audio_max_allowed_peak_dbfs": -1.0,
+      "audio_min_mean_dbfs": -34.0,
+      "audio_sample_rate": 48000,
+      "audio_target_peak_dbfs": -3.2,
+      "bevel_relax_factor": 0.22,
+      "bootstrap_resamples": 400,
+      "critic_seed": 20261227,
+      "default_usable_confidence_0_100": 70.0,
+      "displacement_amplitude": 0.16,
+      "dry_run_only": true,
+      "light_azimuth_deg": 38.0,
+      "light_elevation_deg": 34.0,
+      "max_assets_renders_mib": 4.5,
+      "pbr_metallic_accent": 0.35,
+      "pbr_roughness_base": 0.62,
+      "png_compress_level": 9,
+      "raster_scale_divisor": 2,
+      "render_height": 720,
+      "render_width": 1280,
+      "render_worker_count": 8,
+      "stone_normal_strength": 12.0,
+      "subdivision_max_depth": 2,
+      "texture_resolution": 256,
+      "video_crf": 23,
+      "video_duration_sec": 12.0,
+      "video_fps": 24,
+      "water_normal_strength": 10.5
+    },
+    "cell_id": "f40eb1d24aec1937",
+    "generation": 1,
+    "regime_id": "cpu_evolution_lab_reference",
+    "schema_id": "procedural_mesh_evolution_settings_grid_v1"
+  },
+  "media_probe": {
+    "audio_synth": {
+      "channels": 2,
+      "duration_sec": 12.0,
+      "pcm_peak_dbfs": -3.2,
+      "sample_rate": 48000
+    },
+    "ffprobe": {
+      "audio": {
+        "channels": 2,
+        "codec_name": "aac",
+        "sample_rate": 48000
+      },
+      "duration_sec": 12.0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "size_bytes": 2562515,
+      "video": {
+        "codec_name": "h264",
+        "fps": 24.0,
+        "height": 720,
+        "nb_frames": 288,
+        "pix_fmt": "yuv420p",
+        "width": 1280
+      }
+    },
+    "path": "renders/evolution_gen0_to_gen5.mp4",
+    "volumedetect": {
+      "max_volume_db": -3.4,
+      "mean_volume_db": -14.8
+    }
+  },
+  "monotonicity_proof": {
+    "all_consecutive_cis_non_overlapping": true,
+    "composite_trajectory": [
+      21.85,
+      31.65,
+      62.09,
+      79.81,
+      92.71,
+      97.37
+    ],
+    "non_overlapping_early_vs_final_ci": true,
+    "strictly_monotonic": true,
+    "total_gain_points": 75.52
+  },
+  "pbr_textures": {
+    "maps": {
+      "moss_foliage_albedo.png": {
+        "bytes": 52398,
+        "height": 256,
+        "path": "assets/textures/moss_foliage_albedo.png",
+        "seam_continuity_0_100": 99.12,
+        "shannon_entropy_bits": 5.7548,
+        "width": 256
+      },
+      "stone_albedo.png": {
+        "bytes": 55854,
+        "height": 256,
+        "path": "assets/textures/stone_albedo.png",
+        "seam_continuity_0_100": 97.23,
+        "shannon_entropy_bits": 6.1147,
+        "width": 256
+      },
+      "stone_ao.png": {
+        "bytes": 35233,
+        "height": 256,
+        "path": "assets/textures/stone_ao.png",
+        "seam_continuity_0_100": 91.78,
+        "shannon_entropy_bits": 6.2915,
+        "width": 256
+      },
+      "stone_normal.png": {
+        "bytes": 109689,
+        "height": 256,
+        "normal_metrics": {
+          "mean_b_u8": 248.98,
+          "mean_g_u8": 127.5,
+          "mean_r_u8": 127.55,
+          "positive_z_hemisphere_pct": 100.0,
+          "unit_length_mean": 1.0001,
+          "unit_vector_fidelity_0_100": 98.07
+        },
+        "path": "assets/textures/stone_normal.png",
+        "seam_continuity_0_100": 90.25,
+        "shannon_entropy_bits": 6.1896,
+        "width": 256
+      },
+      "stone_roughness.png": {
+        "bytes": 29459,
+        "height": 256,
+        "path": "assets/textures/stone_roughness.png",
+        "roughness_dynamic_range": 0.7608,
+        "roughness_global_std": 0.1512,
+        "roughness_micro_contrast": 0.0117,
+        "seam_continuity_0_100": 92.33,
+        "shannon_entropy_bits": 7.2303,
+        "width": 256
+      },
+      "water_caustics_albedo.png": {
+        "bytes": 98469,
+        "height": 256,
+        "path": "assets/textures/water_caustics_albedo.png",
+        "seam_continuity_0_100": 87.0,
+        "shannon_entropy_bits": 7.2229,
+        "width": 256
+      },
+      "water_normal.png": {
+        "bytes": 102386,
+        "height": 256,
+        "normal_metrics": {
+          "mean_b_u8": 252.78,
+          "mean_g_u8": 127.5,
+          "mean_r_u8": 127.5,
+          "positive_z_hemisphere_pct": 100.0,
+          "unit_length_mean": 1.0001,
+          "unit_vector_fidelity_0_100": 98.06
+        },
+        "path": "assets/textures/water_normal.png",
+        "seam_continuity_0_100": 92.21,
+        "shannon_entropy_bits": 5.5077,
+        "width": 256
+      }
+    },
+    "resolution": 256,
+    "total_bytes": 483488
+  },
+  "playwright_verification": {
+    "all_passed": true,
+    "viewports": {
+      "desktop_1280x900": {
+        "console_error_count": 0,
+        "external_request_count": 0,
+        "gen0_richness_index": 50.824,
+        "gen5_richness_index": 106.073,
+        "gen_tris_readouts": [
+          "48 tris",
+          "192 tris",
+          "384 tris",
+          "768 tris",
+          "1,152 tris",
+          "1,536 tris"
+        ],
+        "generations_switched": 6,
+        "horizontal_overflow_px": 0,
+        "page_error_count": 0,
+        "passed": true,
+        "per_generation_richness": [
+          {
+            "chroma_mean": 14.919,
+            "edge_energy": 7.708,
+            "gen_index": 0,
+            "luma_std": 65.394,
+            "richness_index": 50.824
+          },
+          {
+            "chroma_mean": 41.915,
+            "edge_energy": 5.812,
+            "gen_index": 1,
+            "luma_std": 56.938,
+            "richness_index": 77.021
+          },
+          {
+            "chroma_mean": 74.189,
+            "edge_energy": 9.77,
+            "gen_index": 2,
+            "luma_std": 51.704,
+            "richness_index": 113.957
+          },
+          {
+            "chroma_mean": 64.343,
+            "edge_energy": 17.925,
+            "gen_index": 3,
+            "luma_std": 65.03,
+            "richness_index": 113.116
+          },
+          {
+            "chroma_mean": 45.713,
+            "edge_energy": 23.759,
+            "gen_index": 4,
+            "luma_std": 69.619,
+            "richness_index": 96.966
+          },
+          {
+            "chroma_mean": 46.835,
+            "edge_energy": 31.789,
+            "gen_index": 5,
+            "luma_std": 77.174,
+            "richness_index": 106.073
+          }
+        ],
+        "renderer": "webgl2",
+        "richness_gain_ratio": 2.09,
+        "viewport": {
+          "height": 900,
+          "width": 1280
+        }
+      },
+      "mobile_390x844": {
+        "console_error_count": 0,
+        "external_request_count": 0,
+        "gen0_richness_index": 53.786,
+        "gen5_richness_index": 106.873,
+        "gen_tris_readouts": [
+          "48 tris",
+          "192 tris",
+          "384 tris",
+          "768 tris",
+          "1,152 tris",
+          "1,536 tris"
+        ],
+        "generations_switched": 6,
+        "horizontal_overflow_px": 0,
+        "page_error_count": 0,
+        "passed": true,
+        "per_generation_richness": [
+          {
+            "chroma_mean": 15.404,
+            "edge_energy": 8.269,
+            "gen_index": 0,
+            "luma_std": 70.051,
+            "richness_index": 53.786
+          },
+          {
+            "chroma_mean": 38.234,
+            "edge_energy": 6.268,
+            "gen_index": 1,
+            "luma_std": 61.358,
+            "richness_index": 75.028
+          },
+          {
+            "chroma_mean": 68.675,
+            "edge_energy": 10.524,
+            "gen_index": 2,
+            "luma_std": 55.708,
+            "richness_index": 109.834
+          },
+          {
+            "chroma_mean": 61.179,
+            "edge_energy": 17.561,
+            "gen_index": 3,
+            "luma_std": 67.017,
+            "richness_index": 110.172
+          },
+          {
+            "chroma_mean": 47.414,
+            "edge_energy": 24.218,
+            "gen_index": 4,
+            "luma_std": 71.488,
+            "richness_index": 100.015
+          },
+          {
+            "chroma_mean": 48.121,
+            "edge_energy": 31.655,
+            "gen_index": 5,
+            "luma_std": 75.83,
+            "richness_index": 106.873
+          }
+        ],
+        "renderer": "webgl2",
+        "richness_gain_ratio": 1.99,
+        "viewport": {
+          "height": 844,
+          "width": 390
+        }
+      }
+    }
+  },
+  "schema_id": "evolution_audit_v1",
+  "studio_html": {
+    "bytes": 1309127,
+    "path": "dist/Game-Evolution-Studio.html"
+  }
+}

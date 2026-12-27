@@ -1,0 +1,1023 @@
+{
+  "schema_id": "procedural_mesh_evolution_settings_grid_v1",
+  "schema_version": "1.0.0",
+  "generation": 1,
+  "default_regime": "cpu_evolution_lab_reference",
+  "lifecycle_states": [
+    "represented",
+    "applicable",
+    "proposed",
+    "dispatched",
+    "evaluated",
+    "verified",
+    "promoted"
+  ],
+  "constants": {
+    "boundary_expansion_factor": 1.5,
+    "sha_hex_prefix_len": 16,
+    "two": 2,
+    "three": 3,
+    "four": 4,
+    "five": 5,
+    "six": 6,
+    "seven": 7,
+    "eight": 8,
+    "nine": 9,
+    "ten": 10,
+    "twelve": 12,
+    "sixteen": 16,
+    "twenty_four": 24,
+    "thirty_two": 32,
+    "forty_eight": 48,
+    "sixty_four": 64,
+    "two_fifty_six": 256,
+    "half": 0.5,
+    "quarter": 0.25,
+    "eighth": 0.125,
+    "third": 0.3333333333333333,
+    "two_thirds": 0.6666666666666666,
+    "three_quarters": 0.75,
+    "two_f": 2.0,
+    "three_f": 3.0,
+    "four_f": 4.0,
+    "six_f": 6.0,
+    "eight_f": 8.0,
+    "ten_f": 10.0,
+    "byte_max": 255.0,
+    "byte_max_int": 255,
+    "byte_mid": 128.0,
+    "byte_mid_int": 128,
+    "u16_max": 32767.0,
+    "score_scale": 100.0,
+    "ci_level": 95.0,
+    "ci_low_pct": 2.5,
+    "ci_high_pct": 97.5,
+    "z_95": 1.96,
+    "eps": 1e-9,
+    "area_eps": 1e-8,
+    "mib_bytes": 1048576.0,
+    "db_factor": 20.0,
+    "deg_to_rad": 0.017453292519943295,
+    "two_pi": 6.283185307179586,
+    "pi": 3.141592653589793,
+    "round_1": 1,
+    "round_2": 2,
+    "round_3": 3,
+    "round_4": 4,
+    "round_6": 6,
+    "idx_x": 0,
+    "idx_y": 1,
+    "idx_z": 2,
+    "idx_w": 3,
+    "luma_r": 0.299,
+    "luma_g": 0.587,
+    "luma_b": 0.114
+  },
+  "axes": {
+    "subdivision_max_depth": {
+      "kind": "integer_range",
+      "default": 2,
+      "low": 1,
+      "high": 4,
+      "unit": "passes",
+      "expandable": true
+    },
+    "displacement_amplitude": {
+      "kind": "float_range",
+      "default": 0.16,
+      "low": 0.02,
+      "high": 0.5,
+      "unit": "world_units",
+      "expandable": true
+    },
+    "bevel_relax_factor": {
+      "kind": "float_range",
+      "default": 0.22,
+      "low": 0.04,
+      "high": 0.45,
+      "unit": "ratio",
+      "expandable": true
+    },
+    "texture_resolution": {
+      "kind": "choice",
+      "default": 256,
+      "values": [128, 256, 512],
+      "unit": "px",
+      "expandable": false
+    },
+    "stone_normal_strength": {
+      "kind": "float_range",
+      "default": 12.0,
+      "low": 1.0,
+      "high": 24.0,
+      "unit": "scalar",
+      "expandable": true
+    },
+    "water_normal_strength": {
+      "kind": "float_range",
+      "default": 10.5,
+      "low": 1.0,
+      "high": 20.0,
+      "unit": "scalar",
+      "expandable": true
+    },
+    "pbr_roughness_base": {
+      "kind": "float_range",
+      "default": 0.62,
+      "low": 0.1,
+      "high": 0.95,
+      "unit": "ratio",
+      "expandable": false
+    },
+    "pbr_metallic_accent": {
+      "kind": "float_range",
+      "default": 0.35,
+      "low": 0.0,
+      "high": 1.0,
+      "unit": "ratio",
+      "expandable": false
+    },
+    "light_azimuth_deg": {
+      "kind": "float_range",
+      "default": 38.0,
+      "low": 0.0,
+      "high": 360.0,
+      "unit": "deg",
+      "expandable": false
+    },
+    "light_elevation_deg": {
+      "kind": "float_range",
+      "default": 34.0,
+      "low": 10.0,
+      "high": 80.0,
+      "unit": "deg",
+      "expandable": false
+    },
+    "render_width": {
+      "kind": "choice",
+      "default": 1280,
+      "values": [640, 960, 1280, 1920],
+      "unit": "px",
+      "expandable": false
+    },
+    "render_height": {
+      "kind": "choice",
+      "default": 720,
+      "values": [360, 540, 720, 1080],
+      "unit": "px",
+      "expandable": false
+    },
+    "raster_scale_divisor": {
+      "kind": "choice",
+      "default": 2,
+      "values": [1, 2],
+      "unit": "factor",
+      "expandable": false
+    },
+    "video_fps": {
+      "kind": "integer_range",
+      "default": 24,
+      "low": 12,
+      "high": 60,
+      "unit": "fps",
+      "expandable": true
+    },
+    "video_duration_sec": {
+      "kind": "float_range",
+      "default": 12.0,
+      "low": 6.0,
+      "high": 30.0,
+      "unit": "seconds",
+      "expandable": true
+    },
+    "video_crf": {
+      "kind": "integer_range",
+      "default": 23,
+      "low": 16,
+      "high": 30,
+      "unit": "crf",
+      "expandable": false
+    },
+    "audio_sample_rate": {
+      "kind": "choice",
+      "default": 48000,
+      "values": [22050, 44100, 48000],
+      "unit": "hz",
+      "expandable": false
+    },
+    "audio_channels": {
+      "kind": "choice",
+      "default": 2,
+      "values": [1, 2],
+      "unit": "channels",
+      "expandable": false
+    },
+    "audio_bitrate_kbps": {
+      "kind": "choice",
+      "default": 128,
+      "values": [96, 128, 192],
+      "unit": "kbps",
+      "expandable": false
+    },
+    "audio_base_freq_hz": {
+      "kind": "float_range",
+      "default": 220.0,
+      "low": 110.0,
+      "high": 440.0,
+      "unit": "hz",
+      "expandable": false
+    },
+    "audio_target_peak_dbfs": {
+      "kind": "float_range",
+      "default": -3.2,
+      "low": -8.0,
+      "high": -1.5,
+      "unit": "dbfs",
+      "expandable": false
+    },
+    "audio_max_allowed_peak_dbfs": {
+      "kind": "float_range",
+      "default": -1.0,
+      "low": -3.0,
+      "high": -0.5,
+      "unit": "dbfs",
+      "expandable": false
+    },
+    "audio_min_mean_dbfs": {
+      "kind": "float_range",
+      "default": -34.0,
+      "low": -48.0,
+      "high": -18.0,
+      "unit": "dbfs",
+      "expandable": false
+    },
+    "max_assets_renders_mib": {
+      "kind": "float_range",
+      "default": 4.5,
+      "low": 2.0,
+      "high": 12.0,
+      "unit": "mib",
+      "expandable": true
+    },
+    "png_compress_level": {
+      "kind": "integer_range",
+      "default": 9,
+      "low": 1,
+      "high": 9,
+      "unit": "level",
+      "expandable": false
+    },
+    "render_worker_count": {
+      "kind": "integer_range",
+      "default": 8,
+      "low": 1,
+      "high": 16,
+      "unit": "workers",
+      "expandable": true
+    },
+    "bootstrap_resamples": {
+      "kind": "integer_range",
+      "default": 400,
+      "low": 100,
+      "high": 2000,
+      "unit": "samples",
+      "expandable": true
+    },
+    "critic_seed": {
+      "kind": "integer_range",
+      "default": 20261227,
+      "low": 1,
+      "high": 99999999,
+      "unit": "seed",
+      "expandable": false
+    },
+    "default_usable_confidence_0_100": {
+      "kind": "float_range",
+      "default": 70.0,
+      "low": 50.0,
+      "high": 95.0,
+      "unit": "score_0_100",
+      "expandable": false
+    },
+    "dry_run_only": {
+      "kind": "boolean",
+      "default": true,
+      "unit": "flag",
+      "expandable": false
+    }
+  },
+  "constraints": [
+    {
+      "id": "aspect_16_9",
+      "kind": "ratio_equal",
+      "numerator": "render_width",
+      "denominator": "render_height",
+      "target_numerator": 16,
+      "target_denominator": 9
+    },
+    {
+      "id": "audio_peak_headroom",
+      "kind": "less_than",
+      "left": "audio_target_peak_dbfs",
+      "right": "audio_max_allowed_peak_dbfs"
+    },
+    {
+      "id": "audio_mean_below_peak",
+      "kind": "less_than",
+      "left": "audio_min_mean_dbfs",
+      "right": "audio_target_peak_dbfs"
+    }
+  ],
+  "regimes": {
+    "cpu_evolution_lab_reference": {
+      "description": "100% CPU 6-generation mesh subdivision, PBR synthesis, 720p film, and zero-CDN studio build.",
+      "overrides": {}
+    },
+    "fast_preview": {
+      "description": "Compact lower-resolution rapid verification profile.",
+      "overrides": {
+        "render_width": 640,
+        "render_height": 360,
+        "video_crf": 26
+      }
+    }
+  },
+  "outputs": {
+    "meshes_dir": "assets/meshes",
+    "textures_dir": "assets/textures",
+    "contact_sheet": "renders/evolution_contact_sheet.png",
+    "evolution_mp4": "renders/evolution_gen0_to_gen5.mp4",
+    "audit_json": "reports/evolution_audit.json",
+    "report_md": "reports/EVOLUTION_REPORT.md",
+    "studio_html": "dist/Game-Evolution-Studio.html",
+    "verification_receipt": "VERIFICATION_RECEIPT.json"
+  },
+  "generations": [
+    {
+      "index": 0,
+      "id": "gen0",
+      "title": "Gen 0: Raw Low-Poly Blockout",
+      "short_label": "GEN 0",
+      "summary": "48 flat triangles, un-beveled prism/pyramid silhouette, flat clay shading",
+      "obj_filename": "gen0_lowpoly.obj",
+      "mtl_filename": "gen0_lowpoly.mtl",
+      "target_triangles": 48,
+      "material_groups": ["raw_clay"],
+      "has_smooth_normals": false,
+      "has_uvs": false,
+      "active_textures": [],
+      "active_mechanics": ["camera_orbit"],
+      "lighting_profile": {
+        "mode": "flat_wireframe",
+        "wireframe_alpha": 0.58,
+        "wireframe_width": 0.052,
+        "sky_top_rgb": [0.06, 0.08, 0.11],
+        "sky_horizon_rgb": [0.11, 0.14, 0.18],
+        "fog_rgb": [0.10, 0.12, 0.16],
+        "fog_density": 0.0,
+        "sun_dir": [0.55, 0.72, 0.42],
+        "sun_rgb": [0.78, 0.78, 0.80],
+        "ambient_rgb": [0.18, 0.19, 0.21],
+        "specular_strength": 0.0,
+        "rim_strength": 0.0,
+        "point_light_intensity": 0.0,
+        "point_light_rgb": [1.0, 0.55, 0.18],
+        "point_light_pos": [1.35, 1.38, 0.45],
+        "point_light_radius": 3.4,
+        "water_reflection_strength": 0.0,
+        "bloom_strength": 0.0,
+        "firefly_count": 0,
+        "star_count": 0,
+        "sun_disc_strength": 0.0,
+        "aurora_strength": 0.0,
+        "exposure": 1.0,
+        "vignette_strength": 0.08
+      }
+    },
+    {
+      "index": 1,
+      "id": "gen1",
+      "title": "Gen 1: Midpoint Subdivided & Beveled",
+      "short_label": "GEN 1",
+      "summary": "192 triangles via 1x midpoint subdivision plus edge-bevel relaxation",
+      "obj_filename": "gen1_subdivided.obj",
+      "mtl_filename": "gen1_subdivided.mtl",
+      "target_triangles": 192,
+      "material_groups": ["subdivided_stone", "subdivided_crown"],
+      "has_smooth_normals": false,
+      "has_uvs": false,
+      "active_textures": [],
+      "active_mechanics": ["camera_orbit", "keyboard_movement"],
+      "lighting_profile": {
+        "mode": "beveled_hemisphere",
+        "wireframe_alpha": 0.22,
+        "wireframe_width": 0.032,
+        "sky_top_rgb": [0.08, 0.15, 0.28],
+        "sky_horizon_rgb": [0.24, 0.34, 0.46],
+        "fog_rgb": [0.22, 0.30, 0.40],
+        "fog_density": 0.025,
+        "sun_dir": [0.58, 0.68, 0.45],
+        "sun_rgb": [1.05, 0.98, 0.90],
+        "ambient_rgb": [0.14, 0.19, 0.26],
+        "specular_strength": 0.18,
+        "rim_strength": 0.12,
+        "point_light_intensity": 0.0,
+        "point_light_rgb": [1.0, 0.55, 0.18],
+        "point_light_pos": [1.35, 1.38, 0.45],
+        "point_light_radius": 3.4,
+        "water_reflection_strength": 0.0,
+        "bloom_strength": 0.0,
+        "firefly_count": 0,
+        "star_count": 0,
+        "sun_disc_strength": 0.18,
+        "aurora_strength": 0.0,
+        "exposure": 1.08,
+        "vignette_strength": 0.12
+      }
+    },
+    {
+      "index": 2,
+      "id": "gen2",
+      "title": "Gen 2: Sculpted Strata & PBR Stone/Moss",
+      "short_label": "GEN 2",
+      "summary": "384 triangles, strata cliffs, smooth vn, UVs, procedural PBR stone & moss",
+      "obj_filename": "gen2_sculpted.obj",
+      "mtl_filename": "gen2_sculpted.mtl",
+      "target_triangles": 384,
+      "material_groups": ["stone_pbr", "moss_pbr", "carved_roof"],
+      "has_smooth_normals": true,
+      "has_uvs": true,
+      "active_textures": [
+        "stone_albedo.png",
+        "stone_normal.png",
+        "stone_roughness.png",
+        "stone_ao.png",
+        "moss_foliage_albedo.png"
+      ],
+      "active_mechanics": ["camera_orbit", "keyboard_movement", "autopilot_tour"],
+      "lighting_profile": {
+        "mode": "pbr_daylight",
+        "wireframe_alpha": 0.0,
+        "wireframe_width": 0.0,
+        "sky_top_rgb": [0.05, 0.18, 0.42],
+        "sky_horizon_rgb": [0.34, 0.52, 0.68],
+        "fog_rgb": [0.28, 0.44, 0.58],
+        "fog_density": 0.045,
+        "sun_dir": [0.62, 0.62, 0.48],
+        "sun_rgb": [1.45, 1.32, 1.12],
+        "ambient_rgb": [0.12, 0.20, 0.30],
+        "specular_strength": 0.52,
+        "rim_strength": 0.28,
+        "point_light_intensity": 0.0,
+        "point_light_rgb": [1.0, 0.58, 0.20],
+        "point_light_pos": [1.35, 1.38, 0.45],
+        "point_light_radius": 3.5,
+        "water_reflection_strength": 0.0,
+        "bloom_strength": 0.08,
+        "firefly_count": 0,
+        "star_count": 0,
+        "sun_disc_strength": 0.35,
+        "aurora_strength": 0.0,
+        "exposure": 1.14,
+        "vignette_strength": 0.16
+      }
+    },
+    {
+      "index": 3,
+      "id": "gen3",
+      "title": "Gen 3: Architecture, Basin & Golden Hour",
+      "short_label": "GEN 3",
+      "summary": "768 triangles, carved stone arch, beacon, water basin, steps, golden rim & fog",
+      "obj_filename": "gen3_architectural.obj",
+      "mtl_filename": "gen3_architectural.mtl",
+      "target_triangles": 768,
+      "material_groups": [
+        "stone_pbr",
+        "moss_pbr",
+        "carved_roof",
+        "carved_stone",
+        "beacon_glow",
+        "water_basin"
+      ],
+      "has_smooth_normals": true,
+      "has_uvs": true,
+      "active_textures": [
+        "stone_albedo.png",
+        "stone_normal.png",
+        "stone_roughness.png",
+        "stone_ao.png",
+        "moss_foliage_albedo.png",
+        "water_caustics_albedo.png",
+        "water_normal.png"
+      ],
+      "active_mechanics": [
+        "camera_orbit",
+        "keyboard_movement",
+        "autopilot_tour",
+        "collectible_beacons"
+      ],
+      "lighting_profile": {
+        "mode": "golden_hour_pbr",
+        "wireframe_alpha": 0.0,
+        "wireframe_width": 0.0,
+        "sky_top_rgb": [0.03, 0.07, 0.22],
+        "sky_horizon_rgb": [0.88, 0.32, 0.10],
+        "fog_rgb": [0.46, 0.22, 0.14],
+        "fog_density": 0.070,
+        "sun_dir": [0.76, 0.34, 0.55],
+        "sun_rgb": [1.95, 1.05, 0.44],
+        "ambient_rgb": [0.10, 0.13, 0.24],
+        "specular_strength": 0.82,
+        "rim_strength": 0.65,
+        "point_light_intensity": 0.85,
+        "point_light_rgb": [1.0, 0.62, 0.18],
+        "point_light_pos": [1.35, 1.38, 0.45],
+        "point_light_radius": 4.2,
+        "water_reflection_strength": 0.52,
+        "bloom_strength": 0.32,
+        "firefly_count": 0,
+        "star_count": 20,
+        "sun_disc_strength": 0.85,
+        "aurora_strength": 0.0,
+        "exposure": 1.18,
+        "vignette_strength": 0.22
+      }
+    },
+    {
+      "index": 4,
+      "id": "gen4",
+      "title": "Gen 4: Organic Props, Reflections & Glow",
+      "short_label": "GEN 4",
+      "summary": "1,152 triangles, articulated companion, reeds, stepping stones, warm glow & fireflies",
+      "obj_filename": "gen4_organic_props.obj",
+      "mtl_filename": "gen4_organic_props.mtl",
+      "target_triangles": 1152,
+      "material_groups": [
+        "stone_pbr",
+        "moss_pbr",
+        "carved_roof",
+        "carved_stone",
+        "beacon_glow",
+        "water_basin",
+        "actor_shell",
+        "actor_accent",
+        "reed_foliage",
+        "pathway_stone",
+        "ambient_orb"
+      ],
+      "has_smooth_normals": true,
+      "has_uvs": true,
+      "active_textures": [
+        "stone_albedo.png",
+        "stone_normal.png",
+        "stone_roughness.png",
+        "stone_ao.png",
+        "moss_foliage_albedo.png",
+        "water_caustics_albedo.png",
+        "water_normal.png"
+      ],
+      "active_mechanics": [
+        "camera_orbit",
+        "keyboard_movement",
+        "autopilot_tour",
+        "collectible_beacons",
+        "dynamic_water_reflection",
+        "ambient_particles"
+      ],
+      "lighting_profile": {
+        "mode": "dusk_campfire_pbr",
+        "wireframe_alpha": 0.0,
+        "wireframe_width": 0.0,
+        "sky_top_rgb": [0.015, 0.025, 0.09],
+        "sky_horizon_rgb": [0.54, 0.14, 0.16],
+        "fog_rgb": [0.16, 0.09, 0.16],
+        "fog_density": 0.078,
+        "sun_dir": [0.72, 0.28, -0.63],
+        "sun_rgb": [1.25, 0.58, 0.36],
+        "ambient_rgb": [0.07, 0.10, 0.22],
+        "specular_strength": 0.92,
+        "rim_strength": 0.82,
+        "point_light_intensity": 2.35,
+        "point_light_rgb": [1.0, 0.54, 0.14],
+        "point_light_pos": [1.35, 1.38, 0.45],
+        "point_light_radius": 5.4,
+        "water_reflection_strength": 0.76,
+        "bloom_strength": 0.48,
+        "firefly_count": 32,
+        "star_count": 75,
+        "sun_disc_strength": 0.55,
+        "aurora_strength": 0.20,
+        "exposure": 1.24,
+        "vignette_strength": 0.26
+      }
+    },
+    {
+      "index": 5,
+      "id": "gen5",
+      "title": "Gen 5: High-Craft Twilight Showcase",
+      "short_label": "GEN 5",
+      "summary": "1,536 clean manifold tris, micro-beveled hero surfaces, PBR + bloom + particles",
+      "obj_filename": "gen5_highcraft.obj",
+      "mtl_filename": "gen5_highcraft.mtl",
+      "target_triangles": 1536,
+      "material_groups": [
+        "stone_pbr",
+        "moss_pbr",
+        "carved_roof",
+        "carved_stone",
+        "beacon_glow",
+        "water_basin",
+        "actor_shell",
+        "actor_accent",
+        "reed_foliage",
+        "pathway_stone",
+        "ambient_orb"
+      ],
+      "has_smooth_normals": true,
+      "has_uvs": true,
+      "active_textures": [
+        "stone_albedo.png",
+        "stone_normal.png",
+        "stone_roughness.png",
+        "stone_ao.png",
+        "moss_foliage_albedo.png",
+        "water_caustics_albedo.png",
+        "water_normal.png"
+      ],
+      "active_mechanics": [
+        "camera_orbit",
+        "keyboard_movement",
+        "autopilot_tour",
+        "collectible_beacons",
+        "dynamic_water_reflection",
+        "ambient_particles",
+        "evolving_web_audio"
+      ],
+      "lighting_profile": {
+        "mode": "twilight_showcase_pbr",
+        "wireframe_alpha": 0.0,
+        "wireframe_width": 0.0,
+        "sky_top_rgb": [0.008, 0.018, 0.065],
+        "sky_horizon_rgb": [0.06, 0.14, 0.28],
+        "fog_rgb": [0.04, 0.09, 0.19],
+        "fog_density": 0.082,
+        "sun_dir": [-0.55, 0.62, -0.56],
+        "sun_rgb": [0.78, 0.96, 1.48],
+        "ambient_rgb": [0.06, 0.10, 0.22],
+        "specular_strength": 1.0,
+        "rim_strength": 0.95,
+        "point_light_intensity": 3.10,
+        "point_light_rgb": [1.0, 0.58, 0.16],
+        "point_light_pos": [1.35, 1.38, 0.45],
+        "point_light_radius": 6.4,
+        "water_reflection_strength": 0.94,
+        "bloom_strength": 0.72,
+        "firefly_count": 60,
+        "star_count": 160,
+        "sun_disc_strength": 0.78,
+        "aurora_strength": 0.62,
+        "exposure": 1.32,
+        "vignette_strength": 0.28
+      }
+    }
+  ],
+  "mesh_profile": {
+    "base_terrain": {
+      "sides": 6,
+      "bottom_radius": 2.45,
+      "top_radius": 2.05,
+      "y_bottom": -0.58,
+      "y_top": 0.22,
+      "strata_freq_x": 2.1,
+      "strata_freq_z": 1.8,
+      "strata_step_scale": 0.35,
+      "crown_moss_y_threshold": 0.11
+    },
+    "central_pedestal": {
+      "center": [0.0, 0.72, -0.15],
+      "size": [1.18, 1.02, 1.12]
+    },
+    "apex_pyramid": {
+      "sides": 6,
+      "radius": 0.98,
+      "y_base": 1.22,
+      "y_apex": 2.28,
+      "center_x": 0.0,
+      "center_z": -0.15
+    },
+    "perimeter_outcrops": [
+      {"center": [-1.52, 0.16, 0.72], "scale": [0.46, 0.34, 0.42], "seed": 11},
+      {"center": [1.62, 0.14, -0.68], "scale": [0.48, 0.36, 0.40], "seed": 23},
+      {"center": [-1.38, 0.18, -1.04], "scale": [0.54, 0.42, 0.48], "seed": 37},
+      {"center": [0.92, 0.14, -1.58], "scale": [0.44, 0.32, 0.44], "seed": 53},
+      {"center": [-0.36, 0.12, -1.72], "scale": [0.40, 0.28, 0.38], "seed": 71},
+      {"center": [1.74, 0.10, 0.62], "scale": [0.38, 0.28, 0.36], "seed": 89}
+    ],
+    "arch_assembly": {
+      "pillar_sides": 8,
+      "pillar_radius_bottom": 0.17,
+      "pillar_radius_top": 0.14,
+      "pillar_y_bottom": 0.20,
+      "pillar_y_top": 1.62,
+      "left_pillar_xz": [-0.88, 0.74],
+      "right_pillar_xz": [0.88, 0.74],
+      "capstone_size": [0.42, 0.14, 0.42],
+      "capstone_y": 1.68,
+      "voussoir_count": 4,
+      "arch_radius": 0.88,
+      "arch_center_y": 1.68,
+      "arch_z": 0.74,
+      "voussoir_angles_deg": [152.0, 120.0, 60.0, 28.0],
+      "voussoir_size": [0.24, 0.50, 0.32],
+      "keystone_pos": [0.0, 2.55, 0.74],
+      "keystone_size": [0.46, 0.28, 0.35]
+    },
+    "beacon_assembly": {
+      "base_pos": [1.35, 0.36, 0.45],
+      "base_size": [0.42, 0.28, 0.42],
+      "post_pos": [1.35, 0.88, 0.45],
+      "post_size": [0.16, 0.82, 0.16],
+      "core_pos": [1.35, 1.38, 0.45],
+      "core_scale": [0.22, 0.26, 0.22],
+      "cap_sides": 6,
+      "cap_bottom_r": 0.34,
+      "cap_top_r": 0.10,
+      "cap_y_bottom": 1.60,
+      "cap_y_top": 1.84,
+      "cap_xz": [1.35, 0.45]
+    },
+    "water_basin": {
+      "sides": 12,
+      "radius": 2.95,
+      "y_bottom": -0.34,
+      "y_top": -0.06,
+      "rim_stones": [
+        {"center": [-2.22, -0.02, 1.32], "size": [0.56, 0.22, 0.38], "yaw_deg": 28.0},
+        {"center": [2.25, -0.02, 1.28], "size": [0.54, 0.22, 0.36], "yaw_deg": -32.0},
+        {"center": [-2.34, -0.02, -0.95], "size": [0.52, 0.22, 0.38], "yaw_deg": -18.0},
+        {"center": [2.32, -0.02, -1.05], "size": [0.52, 0.22, 0.36], "yaw_deg": 22.0}
+      ]
+    },
+    "terrace_steps": [
+      {"center": [0.0, 0.24, 1.48], "size": [1.36, 0.12, 0.34]},
+      {"center": [0.0, 0.32, 1.22], "size": [1.28, 0.14, 0.32]},
+      {"center": [0.0, 0.40, 0.98], "size": [1.20, 0.14, 0.30]},
+      {"center": [0.0, 0.48, 0.74], "size": [1.14, 0.14, 0.28]},
+      {"center": [0.0, 0.56, 0.50], "size": [1.08, 0.14, 0.28]}
+    ],
+    "articulated_actor": {
+      "torso_pos": [-0.96, 0.56, 1.28],
+      "torso_scale": [0.22, 0.18, 0.34],
+      "head_pos": [-0.88, 0.80, 1.54],
+      "head_scale": [0.16, 0.15, 0.18],
+      "ears": [
+        {"center": [-0.96, 0.96, 1.52], "size": [0.07, 0.16, 0.08]},
+        {"center": [-0.80, 0.96, 1.52], "size": [0.07, 0.16, 0.08]}
+      ],
+      "legs": [
+        {"center": [-1.08, 0.34, 1.44], "size": [0.08, 0.28, 0.08]},
+        {"center": [-0.84, 0.34, 1.44], "size": [0.08, 0.28, 0.08]},
+        {"center": [-1.08, 0.34, 1.12], "size": [0.08, 0.28, 0.08]},
+        {"center": [-0.84, 0.34, 1.12], "size": [0.08, 0.28, 0.08]}
+      ],
+      "tail_segments": [
+        {"center": [-1.04, 0.64, 0.94], "size": [0.10, 0.10, 0.22]},
+        {"center": [-1.14, 0.76, 0.78], "size": [0.11, 0.12, 0.20]},
+        {"center": [-1.20, 0.90, 0.68], "size": [0.09, 0.14, 0.16]}
+      ],
+      "amulet": {"center": [-0.91, 0.64, 1.62], "size": [0.09, 0.09, 0.07]}
+    },
+    "foliage_stalks": [
+      {"xz": [-1.92, 1.42], "height": 0.78, "width": 0.045, "lean": [0.08, 0.04]},
+      {"xz": [-1.80, 1.56], "height": 0.64, "width": 0.040, "lean": [-0.06, 0.05]},
+      {"xz": [-2.04, 1.24], "height": 0.70, "width": 0.042, "lean": [0.05, -0.04]},
+      {"xz": [1.86, 1.38], "height": 0.74, "width": 0.044, "lean": [-0.07, 0.06]},
+      {"xz": [1.98, 1.18], "height": 0.62, "width": 0.040, "lean": [0.06, 0.05]},
+      {"xz": [1.74, 1.52], "height": 0.82, "width": 0.046, "lean": [-0.05, -0.05]},
+      {"xz": [-2.12, -0.42], "height": 0.72, "width": 0.044, "lean": [0.07, -0.04]},
+      {"xz": [-2.02, -0.58], "height": 0.60, "width": 0.040, "lean": [-0.04, -0.06]},
+      {"xz": [2.08, -0.34], "height": 0.76, "width": 0.045, "lean": [-0.06, 0.04]},
+      {"xz": [1.98, -0.50], "height": 0.66, "width": 0.042, "lean": [0.05, -0.05]}
+    ],
+    "pathway_stones": [
+      {"center": [0.02, -0.01, 2.02], "size": [0.56, 0.12, 0.38], "yaw_deg": 6.0},
+      {"center": [-0.26, -0.01, 2.46], "size": [0.50, 0.12, 0.34], "yaw_deg": -14.0},
+      {"center": [0.48, -0.01, 1.88], "size": [0.46, 0.11, 0.32], "yaw_deg": 18.0},
+      {"center": [0.94, -0.01, 1.62], "size": [0.48, 0.11, 0.34], "yaw_deg": -8.0}
+    ],
+    "ambient_orbs": [
+      {"center": [-0.72, 1.64, 1.18], "scale": [0.085, 0.085, 0.085], "hero_refine": true},
+      {"center": [0.96, 1.92, -0.42], "scale": [0.090, 0.090, 0.090], "hero_refine": true},
+      {"center": [1.62, 1.56, 0.98], "scale": [0.075, 0.075, 0.075], "hero_refine": false},
+      {"center": [-1.42, 1.18, -0.62], "scale": [0.080, 0.080, 0.080], "hero_refine": false}
+    ],
+    "hero_micro_bevel_relax": 0.14,
+    "materials": {
+      "raw_clay": {"kd": [0.64, 0.65, 0.68], "ks": [0.05, 0.05, 0.05], "ke": [0.0, 0.0, 0.0], "ns": 12.0, "roughness": 0.92, "metallic": 0.0, "texture_kind": "none"},
+      "subdivided_stone": {"kd": [0.58, 0.61, 0.64], "ks": [0.14, 0.14, 0.15], "ke": [0.0, 0.0, 0.0], "ns": 24.0, "roughness": 0.78, "metallic": 0.05, "texture_kind": "none"},
+      "subdivided_crown": {"kd": [0.46, 0.56, 0.48], "ks": [0.12, 0.14, 0.12], "ke": [0.0, 0.0, 0.0], "ns": 20.0, "roughness": 0.80, "metallic": 0.04, "texture_kind": "none"},
+      "stone_pbr": {"kd": [0.76, 0.75, 0.72], "ks": [0.34, 0.34, 0.35], "ke": [0.0, 0.0, 0.0], "ns": 48.0, "roughness": 0.62, "metallic": 0.08, "texture_kind": "stone"},
+      "moss_pbr": {"kd": [0.56, 0.76, 0.44], "ks": [0.18, 0.22, 0.16], "ke": [0.0, 0.0, 0.0], "ns": 28.0, "roughness": 0.76, "metallic": 0.02, "texture_kind": "moss"},
+      "carved_roof": {"kd": [0.42, 0.50, 0.58], "ks": [0.44, 0.48, 0.54], "ke": [0.0, 0.0, 0.0], "ns": 64.0, "roughness": 0.46, "metallic": 0.24, "texture_kind": "stone"},
+      "carved_stone": {"kd": [0.80, 0.76, 0.70], "ks": [0.40, 0.38, 0.36], "ke": [0.0, 0.0, 0.0], "ns": 56.0, "roughness": 0.54, "metallic": 0.10, "texture_kind": "stone"},
+      "beacon_glow": {"kd": [1.0, 0.78, 0.34], "ks": [0.95, 0.85, 0.55], "ke": [1.45, 0.92, 0.32], "ns": 120.0, "roughness": 0.18, "metallic": 0.10, "texture_kind": "none"},
+      "water_basin": {"kd": [0.24, 0.56, 0.68], "ks": [0.88, 0.94, 1.0], "ke": [0.04, 0.12, 0.18], "ns": 140.0, "roughness": 0.14, "metallic": 0.18, "texture_kind": "water"},
+      "actor_shell": {"kd": [0.88, 0.52, 0.30], "ks": [0.46, 0.36, 0.28], "ke": [0.04, 0.02, 0.01], "ns": 64.0, "roughness": 0.42, "metallic": 0.15, "texture_kind": "none"},
+      "actor_accent": {"kd": [0.40, 0.92, 0.88], "ks": [0.85, 0.98, 0.96], "ke": [0.42, 0.95, 0.88], "ns": 110.0, "roughness": 0.20, "metallic": 0.35, "texture_kind": "none"},
+      "reed_foliage": {"kd": [0.34, 0.62, 0.34], "ks": [0.22, 0.28, 0.20], "ke": [0.0, 0.0, 0.0], "ns": 32.0, "roughness": 0.66, "metallic": 0.02, "texture_kind": "moss"},
+      "pathway_stone": {"kd": [0.72, 0.70, 0.66], "ks": [0.38, 0.38, 0.38], "ke": [0.0, 0.0, 0.0], "ns": 52.0, "roughness": 0.52, "metallic": 0.08, "texture_kind": "stone"},
+      "ambient_orb": {"kd": [0.96, 0.92, 0.52], "ks": [1.0, 0.96, 0.72], "ke": [1.55, 1.32, 0.55], "ns": 128.0, "roughness": 0.15, "metallic": 0.10, "texture_kind": "none"}
+    }
+  },
+  "texture_profile": {
+    "seed_stone": 101,
+    "seed_water": 202,
+    "seed_moss": 303,
+    "octaves": [
+      {"freq": 4, "weight": 0.40},
+      {"freq": 8, "weight": 0.24},
+      {"freq": 16, "weight": 0.16},
+      {"freq": 32, "weight": 0.10},
+      {"freq": 64, "weight": 0.06},
+      {"freq": 128, "weight": 0.04}
+    ],
+    "stone_voronoi_cells": 6,
+    "stone_voronoi_mix": 0.36,
+    "stone_dark_rgb": [0.26, 0.25, 0.24],
+    "stone_mid_rgb": [0.49, 0.47, 0.44],
+    "stone_light_rgb": [0.68, 0.66, 0.62],
+    "stone_lichen_rgb": [0.36, 0.44, 0.31],
+    "stone_lichen_thresh": 0.68,
+    "stone_lichen_mix": 0.28,
+    "stone_roughness_min": 0.20,
+    "stone_roughness_max": 0.96,
+    "stone_ao_min": 0.36,
+    "stone_ao_max": 1.0,
+    "stone_ao_blur_radius": 3,
+    "water_voronoi_cells": 8,
+    "water_deep_rgb": [0.06, 0.24, 0.38],
+    "water_mid_rgb": [0.14, 0.46, 0.62],
+    "water_caustic_rgb": [0.66, 0.94, 0.98],
+    "water_caustic_power": 2.6,
+    "moss_dark_rgb": [0.11, 0.23, 0.10],
+    "moss_mid_rgb": [0.24, 0.44, 0.19],
+    "moss_tip_rgb": [0.48, 0.66, 0.26],
+    "moss_tuft_freq": 24,
+    "sobel_center_weight": 2.0,
+    "sobel_divisor": 8.0,
+    "entropy_bins": 256,
+    "min_entropy_bits": 4.5,
+    "min_normal_fidelity_0_100": 98.0
+  },
+  "critic_profile": {
+    "axis_weights": {
+      "geometry_topology": 0.20,
+      "surface_materials": 0.17,
+      "procedural_textures": 0.18,
+      "lighting_atmosphere": 0.20,
+      "mechanics_and_ideas": 0.15,
+      "performance_budget": 0.10
+    },
+    "target_max_triangles": 1536,
+    "max_realtime_triangles": 2048,
+    "target_material_groups": 11,
+    "target_texture_count": 7,
+    "target_mechanics_count": 7,
+    "min_gen5_composite": 94.0,
+    "max_gen0_composite": 26.0,
+    "min_gen0_composite": 18.0,
+    "max_frame_render_ms": 650.0,
+    "patch_grid_rows": 4,
+    "patch_grid_cols": 4,
+    "geometry_weights": {
+      "density_w": 0.42,
+      "manifold_w": 0.18,
+      "normals_uv_w": 0.24,
+      "silhouette_w": 0.16
+    },
+    "material_weights": {
+      "diversity_w": 0.48,
+      "pbr_binding_w": 0.34,
+      "emissive_water_w": 0.18
+    },
+    "texture_weights": {
+      "coverage_w": 0.42,
+      "entropy_w": 0.22,
+      "normal_fidelity_w": 0.20,
+      "seam_contrast_w": 0.16
+    },
+    "lighting_weights": {
+      "dynamic_range_w": 0.22,
+      "chromatic_richness_w": 0.20,
+      "feature_stack_w": 0.46,
+      "edge_contrast_w": 0.12
+    },
+    "perf_weights": {
+      "tri_budget_w": 0.35,
+      "disk_budget_w": 0.35,
+      "frame_time_w": 0.30
+    },
+    "entropy_norm_target": 7.0,
+    "roughness_contrast_norm": 0.035,
+    "dynamic_range_norm": 175.0,
+    "chromatic_std_norm": 36.0,
+    "edge_energy_norm": 10.5,
+    "perf_floor_gen_bonus": [64.0, 72.0, 80.0, 88.0, 94.0, 100.0],
+    "gen0_geom_baseline": 24.0,
+    "gen0_mat_baseline": 12.0,
+    "gen0_light_baseline": 16.0,
+    "max_frame_render_ms": 1400.0,
+    "gamma_linear": 2.2
+  },
+  "render_profile": {
+    "camera_radius": 6.1,
+    "camera_height": 2.65,
+    "camera_look_at": [0.0, 0.72, 0.10],
+    "camera_fov_deg": 40.0,
+    "camera_start_azimuth_deg": -28.0,
+    "camera_orbit_sweep_deg": 240.0,
+    "camera_still_azimuth_deg": 28.0,
+    "near_clip": 0.2,
+    "far_clip": 30.0,
+    "crossfade_frames": 6,
+    "bloom_threshold": 0.78,
+    "bloom_downsample": 4,
+    "bloom_blur_radius": 6,
+    "aces_a": 2.51,
+    "aces_b": 0.03,
+    "aces_c": 2.43,
+    "aces_d": 0.59,
+    "aces_e": 0.14,
+    "gamma_inv": 0.45454545454545453,
+    "uv_tiling_stone": 2.5,
+    "uv_tiling_water": 3.5,
+    "uv_tiling_moss": 3.0,
+    "font_bold_path": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "font_mono_path": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
+    "hud_title_size": 24,
+    "hud_subtitle_size": 15,
+    "hud_metric_size": 17,
+    "hud_small_size": 13,
+    "hud_margin_px": 22,
+    "hud_panel_pad_px": 14,
+    "hud_bar_height_px": 8,
+    "hud_bar_width_px": 170,
+    "contact_sheet": {
+      "cols": 3,
+      "rows": 2,
+      "tile_width": 500,
+      "tile_height": 330,
+      "header_height": 68,
+      "footer_height": 38,
+      "padding": 16,
+      "bg_rgb": [12, 16, 24],
+      "card_rgb": [20, 26, 38],
+      "border_rgb": [54, 68, 92],
+      "accent_rgb": [244, 180, 74],
+      "text_rgb": [238, 244, 252],
+      "muted_rgb": [154, 170, 194]
+    }
+  },
+  "audio_profile": {
+    "scale_ratios": [1.0, 1.1892, 1.3348, 1.4983, 1.7818, 2.0, 2.2449, 2.6697],
+    "pad_chord_ratios": [0.5, 1.0, 1.4983, 1.8877, 2.2449],
+    "notes_per_sec": 4.0,
+    "square_duty": 0.5,
+    "marimba_decay": 7.5,
+    "chime_decay": 3.2,
+    "pad_detune_ratio": 1.0035,
+    "water_lfo_hz": 0.35,
+    "water_smooth_taps": 18,
+    "fade_edge_sec": 0.18,
+    "stereo_pan_spread": 0.42,
+    "gen_layer_gains": [
+      {"square": 0.55, "sub": 0.0, "marimba": 0.0, "pad": 0.0, "chime": 0.0, "water": 0.0},
+      {"square": 0.36, "sub": 0.34, "marimba": 0.14, "pad": 0.0, "chime": 0.0, "water": 0.0},
+      {"square": 0.14, "sub": 0.32, "marimba": 0.44, "pad": 0.14, "chime": 0.0, "water": 0.08},
+      {"square": 0.0, "sub": 0.28, "marimba": 0.36, "pad": 0.36, "chime": 0.24, "water": 0.16},
+      {"square": 0.0, "sub": 0.26, "marimba": 0.28, "pad": 0.52, "chime": 0.34, "water": 0.28},
+      {"square": 0.0, "sub": 0.24, "marimba": 0.22, "pad": 0.68, "chime": 0.44, "water": 0.34}
+    ]
+  },
+  "studio_profile": {
+    "collectible_beacons": [
+      {"id": "beacon_0", "x": 1.35, "y": 1.38, "z": 0.45, "label": "Shrine Lantern"},
+      {"id": "beacon_1", "x": -0.96, "y": 1.15, "z": 1.28, "label": "Guardian Crest"},
+      {"id": "beacon_2", "x": 0.0, "y": 2.38, "z": -0.15, "label": "Apex Spire"},
+      {"id": "beacon_3", "x": -1.52, "y": 0.68, "z": 0.72, "label": "West Cliff Orb"},
+      {"id": "beacon_4", "x": 1.62, "y": 0.66, "z": -0.68, "label": "East Moss Orb"},
+      {"id": "beacon_5", "x": 0.02, "y": 0.42, "z": 2.02, "label": "Basin Stepping Stone"}
+    ],
+    "player_start": [0.0, 0.35, 2.35],
+    "collect_radius": 0.72,
+    "move_speed": 2.4
+  },
+  "playwright_profile": {
+    "viewports": {
+      "desktop_1280x900": {"width": 1280, "height": 900},
+      "mobile_390x844": {"width": 390, "height": 844}
+    },
+    "settle_wait_ms": 220,
+    "min_richness_gain_ratio": 1.15
+  }
+}

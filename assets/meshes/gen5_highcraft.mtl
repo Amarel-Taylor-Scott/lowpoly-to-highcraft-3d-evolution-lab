@@ -1,0 +1,120 @@
+# Procedural material library for gen5
+
+newmtl actor_accent
+Kd 0.4000 0.9200 0.8800
+Ks 0.8500 0.9800 0.9600
+Ke 0.4200 0.9500 0.8800
+Ns 110.00
+Pr 0.200
+Pm 0.350
+d 1.0000
+
+newmtl actor_shell
+Kd 0.8800 0.5200 0.3000
+Ks 0.4600 0.3600 0.2800
+Ke 0.0400 0.0200 0.0100
+Ns 64.00
+Pr 0.420
+Pm 0.150
+d 1.0000
+
+newmtl ambient_orb
+Kd 0.9600 0.9200 0.5200
+Ks 1.0000 0.9600 0.7200
+Ke 1.5500 1.3200 0.5500
+Ns 128.00
+Pr 0.150
+Pm 0.100
+d 1.0000
+
+newmtl beacon_glow
+Kd 1.0000 0.7800 0.3400
+Ks 0.9500 0.8500 0.5500
+Ke 1.4500 0.9200 0.3200
+Ns 120.00
+Pr 0.180
+Pm 0.100
+d 1.0000
+
+newmtl carved_roof
+Kd 0.4200 0.5000 0.5800
+Ks 0.4400 0.4800 0.5400
+Ke 0.0000 0.0000 0.0000
+Ns 64.00
+Pr 0.460
+Pm 0.240
+d 1.0000
+map_Kd ../textures/stone_albedo.png
+map_Bump ../textures/stone_normal.png
+map_Pr ../textures/stone_roughness.png
+map_Ka ../textures/stone_ao.png
+
+newmtl carved_stone
+Kd 0.8000 0.7600 0.7000
+Ks 0.4000 0.3800 0.3600
+Ke 0.0000 0.0000 0.0000
+Ns 56.00
+Pr 0.540
+Pm 0.100
+d 1.0000
+map_Kd ../textures/stone_albedo.png
+map_Bump ../textures/stone_normal.png
+map_Pr ../textures/stone_roughness.png
+map_Ka ../textures/stone_ao.png
+
+newmtl moss_pbr
+Kd 0.5600 0.7600 0.4400
+Ks 0.1800 0.2200 0.1600
+Ke 0.0000 0.0000 0.0000
+Ns 28.00
+Pr 0.760
+Pm 0.020
+d 1.0000
+map_Kd ../textures/moss_foliage_albedo.png
+
+newmtl pathway_stone
+Kd 0.7200 0.7000 0.6600
+Ks 0.3800 0.3800 0.3800
+Ke 0.0000 0.0000 0.0000
+Ns 52.00
+Pr 0.520
+Pm 0.080
+d 1.0000
+map_Kd ../textures/stone_albedo.png
+map_Bump ../textures/stone_normal.png
+map_Pr ../textures/stone_roughness.png
+map_Ka ../textures/stone_ao.png
+
+newmtl reed_foliage
+Kd 0.3400 0.6200 0.3400
+Ks 0.2200 0.2800 0.2000
+Ke 0.0000 0.0000 0.0000
+Ns 32.00
+Pr 0.660
+Pm 0.020
+d 1.0000
+map_Kd ../textures/moss_foliage_albedo.png
+
+newmtl stone_pbr
+Kd 0.7600 0.7500 0.7200
+Ks 0.3400 0.3400 0.3500
+Ke 0.0000 0.0000 0.0000
+Ns 48.00
+Pr 0.620
+Pm 0.080
+d 1.0000
+map_Kd ../textures/stone_albedo.png
+map_Bump ../textures/stone_normal.png
+map_Pr ../textures/stone_roughness.png
+map_Ka ../textures/stone_ao.png
+
+newmtl water_basin
+Kd 0.2400 0.5600 0.6800
+Ks 0.8800 0.9400 1.0000
+Ke 0.0400 0.1200 0.1800
+Ns 140.00
+Pr 0.140
+Pm 0.180
+d 1.0000
+map_Kd ../textures/water_caustics_albedo.png
+map_Bump ../textures/water_normal.png

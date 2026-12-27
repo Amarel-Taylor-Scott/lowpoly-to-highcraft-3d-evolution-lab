@@ -1,0 +1,693 @@
+{
+  "assets_renders_disk_summary": {
+    "file_count": 21,
+    "files_bytes": {
+      "assets/meshes/gen0_lowpoly.mtl": 164,
+      "assets/meshes/gen0_lowpoly.obj": 3308,
+      "assets/meshes/gen1_subdivided.mtl": 305,
+      "assets/meshes/gen1_subdivided.obj": 13057,
+      "assets/meshes/gen2_sculpted.mtl": 751,
+      "assets/meshes/gen2_sculpted.obj": 31503,
+      "assets/meshes/gen3_architectural.mtl": 1366,
+      "assets/meshes/gen3_architectural.obj": 63976,
+      "assets/meshes/gen4_organic_props.mtl": 2200,
+      "assets/meshes/gen4_organic_props.obj": 97541,
+      "assets/meshes/gen5_highcraft.mtl": 2200,
+      "assets/meshes/gen5_highcraft.obj": 126412,
+      "assets/textures/moss_foliage_albedo.png": 52398,
+      "assets/textures/stone_albedo.png": 55854,
+      "assets/textures/stone_ao.png": 35233,
+      "assets/textures/stone_normal.png": 109689,
+      "assets/textures/stone_roughness.png": 29459,
+      "assets/textures/water_caustics_albedo.png": 98469,
+      "assets/textures/water_normal.png": 102386,
+      "renders/evolution_contact_sheet.png": 662389,
+      "renders/evolution_gen0_to_gen5.mp4": 2562515
+    },
+    "max_allowed_mib": 4.5,
+    "total_bytes": 4051175,
+    "total_mib": 3.864,
+    "within_budget": true
+  },
+  "conformance_gates": {
+    "analog_epistemic_language_gate": "verified",
+    "domain_agnostic_naming_gate": "verified",
+    "zero_em_dash_gate": "verified",
+    "zero_external_cdn_gate": "verified",
+    "zero_hardcoded_values_ast_gate": "verified"
+  },
+  "cpu_only_verified": true,
+  "deliverables": {
+    "contact_sheet_png": {
+      "bytes": 662389,
+      "path": "renders/evolution_contact_sheet.png",
+      "sha256": "fa6fe9558d6e90c783fd37821091d2db4bcfce41eff0e1707c2e734741c91ee3"
+    },
+    "evolution_audit_json": {
+      "bytes": 29481,
+      "path": "reports/evolution_audit.json",
+      "sha256": "dae211c341108f4790d49c1df2c3af40805ab40efa6e54c7e54aa7d8ca967674"
+    },
+    "evolution_mp4": {
+      "bytes": 2562515,
+      "path": "renders/evolution_gen0_to_gen5.mp4",
+      "sha256": "9b1768c8c7c9ff6e764462eb15d9376e47998cafc7ec146ec00cdc32efd2c291"
+    },
+    "evolution_report_md": {
+      "bytes": 2602,
+      "path": "reports/EVOLUTION_REPORT.md",
+      "sha256": "c6fff0133de9cdfcce0da54a383949fb97add7fe2166cfdb8091c891f64970b5"
+    },
+    "meshes": {
+      "gen0": {
+        "bytes": 3308,
+        "path": "assets/meshes/gen0_lowpoly.obj",
+        "sha256": "927e5c7a9dc564562fe16eb97e6f68940f4b9e739d62e0cba38106d4c7e92070"
+      },
+      "gen1": {
+        "bytes": 13057,
+        "path": "assets/meshes/gen1_subdivided.obj",
+        "sha256": "829e0e13c6dbe25a84951c09a6aeab29f6758a18b336af7e928ecebea0f003c0"
+      },
+      "gen2": {
+        "bytes": 31503,
+        "path": "assets/meshes/gen2_sculpted.obj",
+        "sha256": "f1bc9da37e3c4af63372e5017b7c9016ff4ec3703b09c22404ba0283382d72e7"
+      },
+      "gen3": {
+        "bytes": 63976,
+        "path": "assets/meshes/gen3_architectural.obj",
+        "sha256": "14f1e88157b6b1617b6ebd858ccf2888c6956fce2ee5fc0246677b320a4eb768"
+      },
+      "gen4": {
+        "bytes": 97541,
+        "path": "assets/meshes/gen4_organic_props.obj",
+        "sha256": "8e8425c73cae2e8a2f9af8dea6c27824604f4895aa4aca5f45367ddc51cc4de0"
+      },
+      "gen5": {
+        "bytes": 126412,
+        "path": "assets/meshes/gen5_highcraft.obj",
+        "sha256": "71512adce9070c35d6996efe51e739442b422891be0ba369387a09c5320c5c07"
+      }
+    },
+    "settings_grid_json": {
+      "bytes": 32998,
+      "path": "config/settings_grid.json",
+      "sha256": "e1a01c845bd132c7f01169824cb29ec03e96c0befaa75f63637181d345d21677"
+    },
+    "studio_html": {
+      "bytes": 1309127,
+      "path": "dist/Game-Evolution-Studio.html",
+      "sha256": "b84054f415d2497908953758322b0d7aee532a0d36800997f159133dd95a9ebf"
+    },
+    "textures": {
+      "moss_foliage_albedo.png": {
+        "bytes": 52398,
+        "path": "assets/textures/moss_foliage_albedo.png",
+        "sha256": "1a868cf8ef91c4fea8d38747605997674dbc0e0e8cf2e45366e7483b0229dbb0"
+      },
+      "stone_albedo.png": {
+        "bytes": 55854,
+        "path": "assets/textures/stone_albedo.png",
+        "sha256": "50c0533c549757861f43a3e4f44e2291b7bc9618aa866844966a61a007724be8"
+      },
+      "stone_ao.png": {
+        "bytes": 35233,
+        "path": "assets/textures/stone_ao.png",
+        "sha256": "b30fd3bfa032887ddbbd4c3b3346326b94c6972f4f17eef98cdd203f48d6fee1"
+      },
+      "stone_normal.png": {
+        "bytes": 109689,
+        "path": "assets/textures/stone_normal.png",
+        "sha256": "f279eebb67572cd57dd1c7058eb135c0c6549f72cbfcc72f6fa222b55039af21"
+      },
+      "stone_roughness.png": {
+        "bytes": 29459,
+        "path": "assets/textures/stone_roughness.png",
+        "sha256": "cc51ba3b1790f1bd8259a10515952bd4ccce5aeb6b57c2acfd34383693c2a3fd"
+      },
+      "water_caustics_albedo.png": {
+        "bytes": 98469,
+        "path": "assets/textures/water_caustics_albedo.png",
+        "sha256": "cd18cda1acde40a384b8887f525f2c7ce9c97ca8965060ae53f0ab425a702dc9"
+      },
+      "water_normal.png": {
+        "bytes": 102386,
+        "path": "assets/textures/water_normal.png",
+        "sha256": "6e4f456fee917a485efe5dab48a303ae25086cd3f1a74ea7ebe32e6ff5c4f338"
+      }
+    }
+  },
+  "dry_run_only": true,
+  "evolution_summary": {
+    "generations": [
+      {
+        "axes_scores": {
+          "geometry_topology": 24.0,
+          "lighting_atmosphere": 21.66,
+          "mechanics_and_ideas": 14.29,
+          "performance_budget": 85.32,
+          "procedural_textures": 0.0,
+          "surface_materials": 12.0
+        },
+        "clean_manifold": true,
+        "composite_score": {
+          "ci_95_high": 22.17,
+          "ci_95_low": 21.52,
+          "sample_count": 16,
+          "score_0_100": 21.85
+        },
+        "id": "gen0",
+        "triangles": 48,
+        "vertices": 30
+      },
+      {
+        "axes_scores": {
+          "geometry_topology": 36.06,
+          "lighting_atmosphere": 40.51,
+          "mechanics_and_ideas": 28.57,
+          "performance_budget": 85.71,
+          "procedural_textures": 8.0,
+          "surface_materials": 12.0
+        },
+        "clean_manifold": true,
+        "composite_score": {
+          "ci_95_high": 32.02,
+          "ci_95_low": 31.3,
+          "sample_count": 16,
+          "score_0_100": 31.65
+        },
+        "id": "gen1",
+        "triangles": 192,
+        "vertices": 102
+      },
+      {
+        "axes_scores": {
+          "geometry_topology": 70.99,
+          "lighting_atmosphere": 47.89,
+          "mechanics_and_ideas": 42.86,
+          "performance_budget": 86.65,
+          "procedural_textures": 84.53,
+          "surface_materials": 47.09
+        },
+        "clean_manifold": true,
+        "composite_score": {
+          "ci_95_high": 62.43,
+          "ci_95_low": 61.66,
+          "sample_count": 16,
+          "score_0_100": 62.09
+        },
+        "id": "gen2",
+        "triangles": 384,
+        "vertices": 210
+      },
+      {
+        "axes_scores": {
+          "geometry_topology": 89.07,
+          "lighting_atmosphere": 70.0,
+          "mechanics_and_ideas": 57.14,
+          "performance_budget": 87.92,
+          "procedural_textures": 96.33,
+          "surface_materials": 78.18
+        },
+        "clean_manifold": true,
+        "composite_score": {
+          "ci_95_high": 80.14,
+          "ci_95_low": 79.47,
+          "sample_count": 16,
+          "score_0_100": 79.81
+        },
+        "id": "gen3",
+        "triangles": 768,
+        "vertices": 448
+      },
+      {
+        "axes_scores": {
+          "geometry_topology": 96.49,
+          "lighting_atmosphere": 83.99,
+          "mechanics_and_ideas": 85.71,
+          "performance_budget": 91.06,
+          "procedural_textures": 98.67,
+          "surface_materials": 99.37
+        },
+        "clean_manifold": true,
+        "composite_score": {
+          "ci_95_high": 93.05,
+          "ci_95_low": 92.34,
+          "sample_count": 16,
+          "score_0_100": 92.71
+        },
+        "id": "gen4",
+        "triangles": 1152,
+        "vertices": 700
+      },
+      {
+        "axes_scores": {
+          "geometry_topology": 99.21,
+          "lighting_atmosphere": 93.63,
+          "mechanics_and_ideas": 99.15,
+          "performance_budget": 92.05,
+          "procedural_textures": 99.29,
+          "surface_materials": 99.15
+        },
+        "clean_manifold": true,
+        "composite_score": {
+          "ci_95_high": 97.62,
+          "ci_95_low": 97.16,
+          "sample_count": 16,
+          "score_0_100": 97.37
+        },
+        "id": "gen5",
+        "triangles": 1536,
+        "vertices": 892
+      }
+    ],
+    "monotonicity_proof": {
+      "all_consecutive_cis_non_overlapping": true,
+      "composite_trajectory": [
+        21.85,
+        31.65,
+        62.09,
+        79.81,
+        92.71,
+        97.37
+      ],
+      "non_overlapping_early_vs_final_ci": true,
+      "strictly_monotonic": true,
+      "total_gain_points": 75.52
+    }
+  },
+  "generated_utc": "2026-12-27T03:50:40Z",
+  "grid_cell": {
+    "axes": {
+      "audio_base_freq_hz": 220.0,
+      "audio_bitrate_kbps": 128,
+      "audio_channels": 2,
+      "audio_max_allowed_peak_dbfs": -1.0,
+      "audio_min_mean_dbfs": -34.0,
+      "audio_sample_rate": 48000,
+      "audio_target_peak_dbfs": -3.2,
+      "bevel_relax_factor": 0.22,
+      "bootstrap_resamples": 400,
+      "critic_seed": 20261227,
+      "default_usable_confidence_0_100": 70.0,
+      "displacement_amplitude": 0.16,
+      "dry_run_only": true,
+      "light_azimuth_deg": 38.0,
+      "light_elevation_deg": 34.0,
+      "max_assets_renders_mib": 4.5,
+      "pbr_metallic_accent": 0.35,
+      "pbr_roughness_base": 0.62,
+      "png_compress_level": 9,
+      "raster_scale_divisor": 2,
+      "render_height": 720,
+      "render_width": 1280,
+      "render_worker_count": 8,
+      "stone_normal_strength": 12.0,
+      "subdivision_max_depth": 2,
+      "texture_resolution": 256,
+      "video_crf": 23,
+      "video_duration_sec": 12.0,
+      "video_fps": 24,
+      "water_normal_strength": 10.5
+    },
+    "cell_id": "f40eb1d24aec1937",
+    "generation": 1,
+    "regime_id": "cpu_evolution_lab_reference",
+    "schema_id": "procedural_mesh_evolution_settings_grid_v1"
+  },
+  "grid_ledger_snapshot": {
+    "cells": {
+      "f40eb1d24aec1937": {
+        "cell_id": "f40eb1d24aec1937",
+        "evidence": {
+          "applicable": {
+            "regime_id": "cpu_evolution_lab_reference"
+          },
+          "dispatched": {
+            "cpu_only": true
+          },
+          "evaluated": {
+            "gen0_composite_0_100": 21.85,
+            "gen5_composite_0_100": 97.37,
+            "strictly_monotonic": true
+          },
+          "promoted": {
+            "promoted_cell_id": "f40eb1d24aec1937"
+          },
+          "proposed": {
+            "dry_run_only": true
+          },
+          "verified": {
+            "all_gates_passed": true
+          }
+        },
+        "generation": 1,
+        "history": [
+          "represented",
+          "applicable",
+          "proposed",
+          "dispatched",
+          "evaluated",
+          "verified",
+          "promoted"
+        ],
+        "regime_id": "cpu_evolution_lab_reference",
+        "state": "promoted"
+      }
+    },
+    "lifecycle_states": [
+      "represented",
+      "applicable",
+      "proposed",
+      "dispatched",
+      "evaluated",
+      "verified",
+      "promoted"
+    ]
+  },
+  "grid_ledger_state": "promoted",
+  "media_probe": {
+    "audio_synth": {
+      "channels": 2,
+      "duration_sec": 12.0,
+      "pcm_peak_dbfs": -3.2,
+      "sample_rate": 48000
+    },
+    "ffprobe": {
+      "audio": {
+        "channels": 2,
+        "codec_name": "aac",
+        "sample_rate": 48000
+      },
+      "duration_sec": 12.0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "size_bytes": 2562515,
+      "video": {
+        "codec_name": "h264",
+        "fps": 24.0,
+        "height": 720,
+        "nb_frames": 288,
+        "pix_fmt": "yuv420p",
+        "width": 1280
+      }
+    },
+    "path": "renders/evolution_gen0_to_gen5.mp4",
+    "volumedetect": {
+      "max_volume_db": -3.4,
+      "mean_volume_db": -14.8
+    }
+  },
+  "operation_cost_ledger": [
+    {
+      "cell_id": "f40eb1d24aec1937",
+      "duration_sec": 0.16493718791753054,
+      "operation_id": "generate_evolution_meshes",
+      "output_bytes": 342783,
+      "score_0_100": 0.0
+    },
+    {
+      "cell_id": "f40eb1d24aec1937",
+      "duration_sec": 1.01776759698987,
+      "operation_id": "forge_pbr_textures",
+      "output_bytes": 483488,
+      "score_0_100": 0.0
+    },
+    {
+      "cell_id": "f40eb1d24aec1937",
+      "duration_sec": 4.6202617299277335,
+      "operation_id": "render_hero_stills",
+      "output_bytes": 0,
+      "score_0_100": 0.0
+    },
+    {
+      "cell_id": "f40eb1d24aec1937",
+      "duration_sec": 2.175241885939613,
+      "operation_id": "evaluate_evolution",
+      "output_bytes": 23283,
+      "score_0_100": 97.37
+    },
+    {
+      "cell_id": "f40eb1d24aec1937",
+      "duration_sec": 1.3439017271157354,
+      "operation_id": "compose_contact_sheet",
+      "output_bytes": 662389,
+      "score_0_100": 97.37
+    },
+    {
+      "cell_id": "f40eb1d24aec1937",
+      "duration_sec": 84.03154635010287,
+      "operation_id": "render_evolution_video",
+      "output_bytes": 2562515,
+      "score_0_100": 97.37
+    },
+    {
+      "cell_id": "f40eb1d24aec1937",
+      "duration_sec": 0.2108890290837735,
+      "operation_id": "build_studio_html",
+      "output_bytes": 1309127,
+      "score_0_100": 97.37
+    },
+    {
+      "cell_id": "f40eb1d24aec1937",
+      "duration_sec": 38.11080714385025,
+      "operation_id": "playwright_verification",
+      "output_bytes": 0,
+      "score_0_100": 100.0
+    }
+  ],
+  "pbr_textures_summary": {
+    "maps": {
+      "moss_foliage_albedo.png": {
+        "bytes": 52398,
+        "height": 256,
+        "path": "assets/textures/moss_foliage_albedo.png",
+        "seam_continuity_0_100": 99.12,
+        "shannon_entropy_bits": 5.7548,
+        "width": 256
+      },
+      "stone_albedo.png": {
+        "bytes": 55854,
+        "height": 256,
+        "path": "assets/textures/stone_albedo.png",
+        "seam_continuity_0_100": 97.23,
+        "shannon_entropy_bits": 6.1147,
+        "width": 256
+      },
+      "stone_ao.png": {
+        "bytes": 35233,
+        "height": 256,
+        "path": "assets/textures/stone_ao.png",
+        "seam_continuity_0_100": 91.78,
+        "shannon_entropy_bits": 6.2915,
+        "width": 256
+      },
+      "stone_normal.png": {
+        "bytes": 109689,
+        "height": 256,
+        "normal_metrics": {
+          "mean_b_u8": 248.98,
+          "mean_g_u8": 127.5,
+          "mean_r_u8": 127.55,
+          "positive_z_hemisphere_pct": 100.0,
+          "unit_length_mean": 1.0001,
+          "unit_vector_fidelity_0_100": 98.07
+        },
+        "path": "assets/textures/stone_normal.png",
+        "seam_continuity_0_100": 90.25,
+        "shannon_entropy_bits": 6.1896,
+        "width": 256
+      },
+      "stone_roughness.png": {
+        "bytes": 29459,
+        "height": 256,
+        "path": "assets/textures/stone_roughness.png",
+        "roughness_dynamic_range": 0.7608,
+        "roughness_global_std": 0.1512,
+        "roughness_micro_contrast": 0.0117,
+        "seam_continuity_0_100": 92.33,
+        "shannon_entropy_bits": 7.2303,
+        "width": 256
+      },
+      "water_caustics_albedo.png": {
+        "bytes": 98469,
+        "height": 256,
+        "path": "assets/textures/water_caustics_albedo.png",
+        "seam_continuity_0_100": 87.0,
+        "shannon_entropy_bits": 7.2229,
+        "width": 256
+      },
+      "water_normal.png": {
+        "bytes": 102386,
+        "height": 256,
+        "normal_metrics": {
+          "mean_b_u8": 252.78,
+          "mean_g_u8": 127.5,
+          "mean_r_u8": 127.5,
+          "positive_z_hemisphere_pct": 100.0,
+          "unit_length_mean": 1.0001,
+          "unit_vector_fidelity_0_100": 98.06
+        },
+        "path": "assets/textures/water_normal.png",
+        "seam_continuity_0_100": 92.21,
+        "shannon_entropy_bits": 5.5077,
+        "width": 256
+      }
+    },
+    "resolution": 256,
+    "total_bytes": 483488
+  },
+  "playwright_verification": {
+    "all_passed": true,
+    "viewports": {
+      "desktop_1280x900": {
+        "console_error_count": 0,
+        "external_request_count": 0,
+        "gen0_richness_index": 50.824,
+        "gen5_richness_index": 106.073,
+        "gen_tris_readouts": [
+          "48 tris",
+          "192 tris",
+          "384 tris",
+          "768 tris",
+          "1,152 tris",
+          "1,536 tris"
+        ],
+        "generations_switched": 6,
+        "horizontal_overflow_px": 0,
+        "page_error_count": 0,
+        "passed": true,
+        "per_generation_richness": [
+          {
+            "chroma_mean": 14.919,
+            "edge_energy": 7.708,
+            "gen_index": 0,
+            "luma_std": 65.394,
+            "richness_index": 50.824
+          },
+          {
+            "chroma_mean": 41.915,
+            "edge_energy": 5.812,
+            "gen_index": 1,
+            "luma_std": 56.938,
+            "richness_index": 77.021
+          },
+          {
+            "chroma_mean": 74.189,
+            "edge_energy": 9.77,
+            "gen_index": 2,
+            "luma_std": 51.704,
+            "richness_index": 113.957
+          },
+          {
+            "chroma_mean": 64.343,
+            "edge_energy": 17.925,
+            "gen_index": 3,
+            "luma_std": 65.03,
+            "richness_index": 113.116
+          },
+          {
+            "chroma_mean": 45.713,
+            "edge_energy": 23.759,
+            "gen_index": 4,
+            "luma_std": 69.619,
+            "richness_index": 96.966
+          },
+          {
+            "chroma_mean": 46.835,
+            "edge_energy": 31.789,
+            "gen_index": 5,
+            "luma_std": 77.174,
+            "richness_index": 106.073
+          }
+        ],
+        "renderer": "webgl2",
+        "richness_gain_ratio": 2.09,
+        "viewport": {
+          "height": 900,
+          "width": 1280
+        }
+      },
+      "mobile_390x844": {
+        "console_error_count": 0,
+        "external_request_count": 0,
+        "gen0_richness_index": 53.786,
+        "gen5_richness_index": 106.873,
+        "gen_tris_readouts": [
+          "48 tris",
+          "192 tris",
+          "384 tris",
+          "768 tris",
+          "1,152 tris",
+          "1,536 tris"
+        ],
+        "generations_switched": 6,
+        "horizontal_overflow_px": 0,
+        "page_error_count": 0,
+        "passed": true,
+        "per_generation_richness": [
+          {
+            "chroma_mean": 15.404,
+            "edge_energy": 8.269,
+            "gen_index": 0,
+            "luma_std": 70.051,
+            "richness_index": 53.786
+          },
+          {
+            "chroma_mean": 38.234,
+            "edge_energy": 6.268,
+            "gen_index": 1,
+            "luma_std": 61.358,
+            "richness_index": 75.028
+          },
+          {
+            "chroma_mean": 68.675,
+            "edge_energy": 10.524,
+            "gen_index": 2,
+            "luma_std": 55.708,
+            "richness_index": 109.834
+          },
+          {
+            "chroma_mean": 61.179,
+            "edge_energy": 17.561,
+            "gen_index": 3,
+            "luma_std": 67.017,
+            "richness_index": 110.172
+          },
+          {
+            "chroma_mean": 47.414,
+            "edge_energy": 24.218,
+            "gen_index": 4,
+            "luma_std": 71.488,
+            "richness_index": 100.015
+          },
+          {
+            "chroma_mean": 48.121,
+            "edge_energy": 31.655,
+            "gen_index": 5,
+            "luma_std": 75.83,
+            "richness_index": 106.873
+          }
+        ],
+        "renderer": "webgl2",
+        "richness_gain_ratio": 1.99,
+        "viewport": {
+          "height": 844,
+          "width": 390
+        }
+      }
+    }
+  },
+  "pytest_verification": {
+    "command": "pytest -v",
+    "date": "2026-12-27",
+    "evidence_label": "measured",
+    "failed": 0,
+    "passed": 12,
+    "total": 12
+  },
+  "queue_item": "Q-39",
+  "repository": ".",
+  "schema_id": "verification_receipt_v1",
+  "zero_cdn_verified": true
+}
